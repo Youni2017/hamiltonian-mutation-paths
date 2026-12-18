@@ -45,3 +45,7 @@ This repeats the unrestricted search, checks the ten additional inputs, and runs
 ## Citation
 
 [The citation file](CITATION.cff) identifies the computational supplement and its version.
+
+## License
+
+The [MIT License](LICENSE) covers the software, data and documentation in this repository.
