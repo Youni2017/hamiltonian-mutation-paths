@@ -1,0 +1,10 @@
+{
+  "status": "PASSED",
+  "counts": {
+    "single_neighbour_states": 330,
+    "two_neighbour_states": 165,
+    "two_terminal_permutations": 151089,
+    "alternating_candidates": 38208
+  },
+  "scope": "Direction through a unit tail and alternating lower bound. Tails of 1..7 labels, three choices of terminal weights. All initial visits followed by all internal permutations at each deep position for n=6..8, a=2,3, up to global reversal. Local states at n=6..15."
+}

@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-17T18:04:32.985599+00:00",
+  "congruence": {
+    "unit_diagonal": 120,
+    "source_sink": 240,
+    "restricted_word_prefixes": 160
+  },
+  "complete_rows": {
+    "symbolic_prefixes": 102,
+    "ranks": [
+      4,
+      20
+    ],
+    "domain": "a >= 2, coefficients in a-2"
+  },
+  "status": "PASSED"
+}

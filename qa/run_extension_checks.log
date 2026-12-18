@@ -1,0 +1,1 @@
+{'status': 'PASSED', 'word_tests': Counter({'deep': 1300, 'near': 212, 'end': 108}), 'all_orientations': Counter({'permutations': 8560, 'successful': 8}), 'scope': 'Word replays n=4..30. Internal permutations for all signs, one central heavy edge, n=4..7.'}

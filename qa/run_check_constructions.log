@@ -1,0 +1,4 @@
+ALL_POSITION_CONSTRUCTIONS 10 {'position_parameter_families': 42, 'boundary_positions': 27, 'reflected_positions': 19, 'deep_positions': 15}
+ALL_POSITION_CONSTRUCTIONS 20 {'position_parameter_families': 187, 'boundary_positions': 67, 'reflected_positions': 89, 'deep_positions': 120}
+ALL_POSITION_CONSTRUCTIONS 30 {'position_parameter_families': 432, 'boundary_positions': 107, 'reflected_positions': 209, 'deep_positions': 325}
+CONSTRUCTION_VERIFICATION_PASS {'position_parameter_families': 432, 'boundary_positions': 107, 'reflected_positions': 209, 'deep_positions': 325}

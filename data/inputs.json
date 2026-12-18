@@ -1,0 +1,17936 @@
+[
+ {
+  "weights": [
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "reversed_end",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -4,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "main_aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "reversed_end",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -4,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -4,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "main_aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior",
+   "all_signs_single",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3,
+   -2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating",
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3,
+   -3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "reversed_end",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   -1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -3,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   -1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   -3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3,
+   1,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   3,
+   -1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "unit_interior",
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   3,
+   1,
+   1,
+   1,
+   3
+  ],
+  "suites": [
+   "unit_interior"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   3,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   2,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   3,
+   1,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "all_signs_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   3,
+   1
+  ],
+  "suites": [
+   "all_signs_single"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -4,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -4,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -4,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "main_aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -2,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -3,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -2,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -3,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -2,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -3,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   2,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   3,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -2,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -3,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -2,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -3,
+   3
+  ],
+  "suites": [
+   "alternating",
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating",
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3,
+   -1,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -3,
+   1
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3,
+   -1,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -2,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -3,
+   2
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -2,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   2,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -3,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   3,
+   -1,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -2,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -2,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -3,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -3,
+   1,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -2,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   2,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -3,
+   -1,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   3,
+   -1,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -2,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -2,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -3,
+   -3
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -3,
+   3
+  ],
+  "suites": [
+   "alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end",
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -4,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -4,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -4,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -4,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "main_aligned",
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -1,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -1,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -1,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -4
+  ],
+  "suites": [
+   "extra_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -3,
+   4
+  ],
+  "suites": [
+   "extra_alternating"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   -1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   -1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   -1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   -1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   -2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   -1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   -1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   -1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   -1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   -1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   -2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "suites": [
+   "boundary_orientations"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned",
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -2,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -3,
+   -1,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -2,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -3,
+   -1,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -2,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -3,
+   -1,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -2,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3,
+   -2
+  ],
+  "suites": [
+   "aligned"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   2,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   3,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -2,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -3,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   3,
+   -1,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -2,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -3,
+   1,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   2,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   3,
+   -1
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -2
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -3
+  ],
+  "suites": [
+   "alternating_single"
+  ]
+ },
+ {
+  "weights": [
+   -2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -3
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -3,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -4,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -4,
+   -1,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -4,
+   -1,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -4,
+   -1
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -4
+  ],
+  "suites": [
+   "main_aligned"
+  ]
+ },
+ {
+  "weights": [
+   -4,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "suites": [
+   "reversed_end"
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+4 Counter({'short_permutations': 32, 'upper_words': 24, 'aligned_at_left': 12, 'initial_leaf': 9, 'permutation_inputs': 8, 'aligned_at_right': 3})
+5 Counter({'short_permutations': 272, 'upper_words': 72, 'aligned_at_left': 36, 'initial_leaf': 27, 'permutation_inputs': 24, 'aligned_at_right': 9})
+6 Counter({'short_permutations': 2576, 'upper_words': 168, 'aligned_at_left': 84, 'initial_leaf': 63, 'permutation_inputs': 56, 'aligned_at_right': 21})
+7 Counter({'short_permutations': 29456, 'upper_words': 360, 'aligned_at_left': 180, 'initial_leaf': 135, 'permutation_inputs': 120, 'aligned_at_right': 45})
+8 Counter({'short_permutations': 398096, 'upper_words': 744, 'aligned_at_left': 372, 'initial_leaf': 279, 'permutation_inputs': 248, 'aligned_at_right': 93})
+9 Counter({'short_permutations': 398096, 'upper_words': 1512, 'aligned_at_left': 756, 'initial_leaf': 567, 'permutation_inputs': 248, 'aligned_at_right': 189})
+10 Counter({'short_permutations': 398096, 'upper_words': 3048, 'aligned_at_left': 1524, 'initial_leaf': 1143, 'aligned_at_right': 381, 'permutation_inputs': 248})
+11 Counter({'short_permutations': 398096, 'upper_words': 6120, 'aligned_at_left': 3060, 'initial_leaf': 2295, 'aligned_at_right': 765, 'permutation_inputs': 248})

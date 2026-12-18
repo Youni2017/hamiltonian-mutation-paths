@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "word_tests": {
+    "end": 108,
+    "near": 212,
+    "deep": 1300
+  },
+  "all_orientations": {
+    "permutations": 8560,
+    "successful": 8
+  },
+  "scope": "Word replays n=4..30. Internal permutations for all signs, one central heavy edge, n=4..7."
+}

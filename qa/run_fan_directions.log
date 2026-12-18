@@ -1,0 +1,1 @@
+{'scope': 'the marked fan lemma, 1..3 hubs, one extra core vertex, 1..5 unit edges, all signs, zero and positive residuals', 'counts': Counter({'frozen_suffixes': 708, 'decreasing_1': 372, 'increasing_1': 372, 'decreasing_2': 180, 'increasing_2': 180}), 'status': 'PASSED'}

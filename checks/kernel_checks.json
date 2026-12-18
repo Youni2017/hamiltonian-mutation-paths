@@ -1,0 +1,7 @@
+{
+  "separate_kernel_crosscheck": {
+    "mutation_kernel_comparisons": 990,
+    "hamiltonian_DP_vs_permutations": 120
+  },
+  "status": "PASSED"
+}

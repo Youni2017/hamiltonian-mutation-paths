@@ -1,0 +1,142 @@
+{
+  "started_utc": "2026-12-17T18:02:47.081394+00:00",
+  "python": "3.11.7",
+  "sympy": "1.14.0",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "required_files": {
+    "checks/independent_bfs.py": "e535d3a65d1c0b7a8219a810250d2198cdf6270546d0d6c47a3514c77b012b09",
+    "checks/verify_distances.py": "3e01dd1cd1a7c5b2fe028902d3451260b961eb7572131ccabde4b81b749eb8e1",
+    "checks/targeted.py": "40fef9cf19514e8c9a22993475920e89c6f5e445ddc664f9c350c29aed4a070c",
+    "checks/crosscheck_targets.py": "4ea6d19e41923647882b68b15e39f7afc0a3dcdf0ea657cf6500cd30eae47765",
+    "checks/kernel_checks.py": "f65bd8a3b23d31fb35a5eeeba7f1714d2ec16b7b4551c44eae8d6b0a03070a98",
+    "checks/focused_checks.py": "f8cec83094b0a0fd88b9ff8ca349c49afe36762f3f77a972feddbd454a35b180",
+    "checks/general/check_constructions.py": "9eb713f51776229b2ab6e0059690f295815a3571e6249afc2c47fde952c73066",
+    "checks/extension_checks.py": "19ee25d75405ecfa18cbed30630b9eb8033596ee6f39eb6050010dbce43f595b",
+    "checks/oriented_boundary_checks.py": "1a4b0980a1ce56f552e3791c52a1a5d362ec89a7d93bdbde3ee6e0968cad2164",
+    "checks/fan_directions.py": "f95643c4265762257fe61d19fd652b11cb6a6057f4fba6c2f76303de489ba1b5",
+    "checks/marked_tail_checks.py": "fafcc9a8e3eac24d67d6d21657b5c05eeacadde951b57c41e14c7177a93fa078",
+    "checks/alternating_checks.py": "3c7c0d0b4fb9b6499d8c83e3176726c71589e507119cca98a4c89de0840e522b",
+    "checks/run_all.py": "1d35fd9ac7a079a08a750dac1f2611646357ebf29c30d6b9c8c8257dac57a950",
+    "checks/general/polynomial_kernel.py": "a7b95a204675ac6307915c54859518a85b6b674048917a75c9a4bc148a71db1d",
+    "checks/arrows.py": "a952d203082548f1a0ee8c4d32335f169a05f30a9474ac82e48e55513a9d528e",
+    "checks/polygon_checks.py": "3dc2dfef189543f78fc328ee43c89fdf4d3602cd2f35d3af3f1c1caabcbeef28",
+    "data/inputs.json": "5380f5b04d9f92c45825ca6b3c9f1ff4d0142b40b0a0cf779b907be21954656a",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+  },
+  "planned": [
+    "checks/independent_bfs.py",
+    "checks/verify_distances.py",
+    "checks/targeted.py",
+    "checks/crosscheck_targets.py",
+    "checks/kernel_checks.py",
+    "checks/focused_checks.py",
+    "checks/general/check_constructions.py",
+    "checks/extension_checks.py",
+    "checks/oriented_boundary_checks.py",
+    "checks/fan_directions.py",
+    "checks/marked_tail_checks.py",
+    "checks/alternating_checks.py"
+  ],
+  "runs": [
+    {
+      "script": "checks/independent_bfs.py",
+      "started_utc": "2026-12-17T18:02:47.087924+00:00",
+      "sha256": "e535d3a65d1c0b7a8219a810250d2198cdf6270546d0d6c47a3514c77b012b09",
+      "finished_utc": "2026-12-17T18:04:25.031104+00:00",
+      "seconds": 97.943,
+      "returncode": 0
+    },
+    {
+      "script": "checks/verify_distances.py",
+      "started_utc": "2026-12-17T18:04:25.032406+00:00",
+      "sha256": "3e01dd1cd1a7c5b2fe028902d3451260b961eb7572131ccabde4b81b749eb8e1",
+      "finished_utc": "2026-12-17T18:04:25.471729+00:00",
+      "seconds": 0.439,
+      "returncode": 0
+    },
+    {
+      "script": "checks/targeted.py",
+      "started_utc": "2026-12-17T18:04:25.472630+00:00",
+      "sha256": "40fef9cf19514e8c9a22993475920e89c6f5e445ddc664f9c350c29aed4a070c",
+      "finished_utc": "2026-12-17T18:04:30.131764+00:00",
+      "seconds": 4.659,
+      "returncode": 0
+    },
+    {
+      "script": "checks/crosscheck_targets.py",
+      "started_utc": "2026-12-17T18:04:30.132528+00:00",
+      "sha256": "4ea6d19e41923647882b68b15e39f7afc0a3dcdf0ea657cf6500cd30eae47765",
+      "finished_utc": "2026-12-17T18:04:32.727971+00:00",
+      "seconds": 2.595,
+      "returncode": 0
+    },
+    {
+      "script": "checks/kernel_checks.py",
+      "started_utc": "2026-12-17T18:04:32.728977+00:00",
+      "sha256": "f65bd8a3b23d31fb35a5eeeba7f1714d2ec16b7b4551c44eae8d6b0a03070a98",
+      "finished_utc": "2026-12-17T18:04:32.935953+00:00",
+      "seconds": 0.207,
+      "returncode": 0
+    },
+    {
+      "script": "checks/focused_checks.py",
+      "started_utc": "2026-12-17T18:04:32.936689+00:00",
+      "sha256": "f8cec83094b0a0fd88b9ff8ca349c49afe36762f3f77a972feddbd454a35b180",
+      "finished_utc": "2026-12-17T18:04:33.145673+00:00",
+      "seconds": 0.209,
+      "returncode": 0
+    },
+    {
+      "script": "checks/general/check_constructions.py",
+      "started_utc": "2026-12-17T18:04:33.147721+00:00",
+      "sha256": "9eb713f51776229b2ab6e0059690f295815a3571e6249afc2c47fde952c73066",
+      "finished_utc": "2026-12-17T18:04:34.605124+00:00",
+      "seconds": 1.457,
+      "returncode": 0
+    },
+    {
+      "script": "checks/extension_checks.py",
+      "started_utc": "2026-12-17T18:04:34.605817+00:00",
+      "sha256": "19ee25d75405ecfa18cbed30630b9eb8033596ee6f39eb6050010dbce43f595b",
+      "finished_utc": "2026-12-17T18:04:35.353169+00:00",
+      "seconds": 0.747,
+      "returncode": 0
+    },
+    {
+      "script": "checks/oriented_boundary_checks.py",
+      "started_utc": "2026-12-17T18:04:35.354331+00:00",
+      "sha256": "1a4b0980a1ce56f552e3791c52a1a5d362ec89a7d93bdbde3ee6e0968cad2164",
+      "finished_utc": "2026-12-17T18:04:40.371133+00:00",
+      "seconds": 5.017,
+      "returncode": 0
+    },
+    {
+      "script": "checks/fan_directions.py",
+      "started_utc": "2026-12-17T18:04:40.372298+00:00",
+      "sha256": "f95643c4265762257fe61d19fd652b11cb6a6057f4fba6c2f76303de489ba1b5",
+      "finished_utc": "2026-12-17T18:04:40.746255+00:00",
+      "seconds": 0.374,
+      "returncode": 0
+    },
+    {
+      "script": "checks/marked_tail_checks.py",
+      "started_utc": "2026-12-17T18:04:40.747059+00:00",
+      "sha256": "fafcc9a8e3eac24d67d6d21657b5c05eeacadde951b57c41e14c7177a93fa078",
+      "finished_utc": "2026-12-17T18:04:43.627592+00:00",
+      "seconds": 2.881,
+      "returncode": 0
+    },
+    {
+      "script": "checks/alternating_checks.py",
+      "started_utc": "2026-12-17T18:04:43.628808+00:00",
+      "sha256": "3c7c0d0b4fb9b6499d8c83e3176726c71589e507119cca98a4c89de0840e522b",
+      "finished_utc": "2026-12-17T18:04:46.081267+00:00",
+      "seconds": 2.452,
+      "returncode": 0
+    }
+  ],
+  "all_passed": true,
+  "elapsed_seconds": 118.994,
+  "finished_utc": "2026-12-17T18:04:46.082177+00:00"
+}

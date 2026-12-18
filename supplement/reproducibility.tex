@@ -1,0 +1,238 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[expansion=false]{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\begin{document}
+{\Large\bfseries Computational supplement\par}
+{\large\emph{Hamiltonian mutation distance on paths with one heavy edge}\par}
+Zihan Chen, University of Pennsylvania \hfill Version \file{1.0.0}
+
+
+\section*{1. Reading the data}
+The unrestricted search covers 1,436 distinct signed input tuples. All returned
+\file{EXACT}. The counts for $n=4,5,6,7,8$ were respectively
+119, 266, 557, 425 and 69. Repeated tuples were searched once.
+Different labellings or globally reversed orientations may appear
+as different inputs. All labels start at zero. A positive entry $s_i$
+means $i\to i+1$ of weight $s_i$, and a negative one means the reverse
+arrow of weight $-s_i$. The entries in each word are chronological.
+
+Open \file{data/distances.csv} for the full list or any of the five
+subsets below. In each row, \file{signed_weights} and \file{word}
+are JSON arrays. The column \file{suites} lists all matching grids.
+\file{expanded} counts dequeued matrices including the first target,
+and \file{discovered} counts distinct matrices seen by that time.
+\file{data/search.json} also records expansion counts by depth
+and run times. At the first successful depth the count can be partial.
+
+\begin{center}\small
+\begin{tabular}{@{}llr|rrrr@{}}
+\toprule
+File in \file{data/} & Result & Rows & $n-2$ & $n-1$ & $n$ & $n+1$\\\midrule
+\file{main_laws.csv} & Corollary 1.2 &75&18&27&30&0\\
+\quad same file & Corollary 1.2 &15&0&0&0&15\\
+\file{aligned.csv} & Theorem 4.3 &255&78&142&35&0\\
+\file{alternating.csv} & Proposition 4.2 &212&0&0&162&50\\
+\file{alternating_single.csv} & Proposition 5.2 &50&0&0&24&26\\
+\file{boundary_orientations.csv} & Theorem 1.1 &472&0&174&178&120\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last four columns count exact distances. Rows of different
+files can overlap. Of the 212 alternating inputs, 194 exceed the
+lower bound of Proposition 4.2 by one and 18 exceed it by two.
+Each contains at least one heavy edge.
+
+\textbf{Example at a deep position.}
+Take the tuple $(-1,1,-2,1,-1)$. The heavy edge has depth two
+and neither of its neighbours is aligned with it. The lower bound
+of Proposition 5.2 is six. The numbers dequeued at depths zero
+through seven were
+\[
+ 1,\ 6,\ 20,\ 49,\ 124,\ 326,\ 820,\ 449 .
+\]
+Every layer through six was exhausted. The last layer stops at
+the word $(0,3,2,1,3,4,1)$. There were 1,795 matrices dequeued
+and 4,773 discovered. The verification program checks both the
+completed layer counts printed in the paper and the witness.
+Other orders of visiting labels can give different shortest words.
+The verifier accepts any witness attaining the saved distance.
+
+\textbf{Two separate sets.}
+Only the 1,436 cases are in \file{data/distances.csv}.
+Ten additional searches at $n=9,10$ are in \file{checks/targeted.json}.
+Page 3 explains how they were checked. Page 4 maps programs to results.
+\newpage
+\section*{2. Input grids and scope}
+The function \file{grids()} in \file{checks/independent_bfs.py}
+assigns the following names before any searches. We use all positions
+specified in each row. Unless otherwise stated the other edges have
+weight one. Aligned tuples are negative throughout. Alternating
+tuples start with a negative entry and change sign at every edge.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}lrr>{\raggedright\arraybackslash}p{.47\linewidth}@{}}
+\toprule
+Grid & $n$ & Rows & Weights and orientations\\\midrule
+\file{main_aligned} &4--8&75& One heavy edge of weight $2,3,4$ in each position, aligned.\\
+\file{reversed_end} &4--8&15& $(-a,1,\ldots,1)$ for $a=2,3,4$.\\
+\file{aligned} &4--8&255& End weights independently in $\{1,2,3\}$ through $n=7$ and in $\{1,2\}$ at $n=8$. Either unit interior or one internal weight $2$ or $3$. Exclude the all-unit tuple.\\
+\file{alternating} &4--7&212& Same absolute weights as the preceding grid through $n=7$, alternating.\\
+\file{all_signs_single} &4--6&496& One heavy edge of weight $2,3$ in each position and every sign vector.\\
+\file{alternating_single} &4--8&50& One heavy edge of weight $2,3$ in each position, alternating.\\
+\file{unit_interior} &4--6&448& Every sign vector. End weights in $\{1,2,3\}^2$ except $(1,1)$, with unit interior.\\
+\file{extra_aligned} &4--7&28& End pair $(2,3)$ or $(1,4)$, unit interior or one internal weight $3$, aligned.\\
+\file{extra_alternating} &4--7&28& Same as the preceding grid, alternating.\\
+\file{boundary_orientations} &4--7&472& Every sign vector, one heavy edge of weight $2$, both ends and depths zero and one.\\
+\bottomrule
+\end{tabular}
+\end{center}
+Of the 496 all-sign inputs with one heavy edge, 432 have depth at most
+one and hence fall under Theorem 1.1. The remaining 64 have $n=6$
+and depth two. The 448 unit-interior inputs test Corollary 2.8.
+The two extra grids include some previously counted inputs.
+They test Theorem 4.3 and Proposition 4.2, respectively.
+
+\textbf{Counting the union.}
+In table order, the grids contribute
+$75,15,207,212,442,14,200,10,14,247$ new tuples.
+The first nine give 1,189 distinct inputs. The last shares
+225 inputs with this union, giving $1189+472-225=1436$.
+The field \file{ledger} in \file{checks/verify_distances.json}
+reports each size, increment and running total.
+Among the 472, 294 heavy edges belong to a directed two-step
+path. The other 178 require the extra step of Lemma 3.6,
+including 148 nonalternating orientations.
+
+\textbf{Search.}
+The state key is the full upper triangle in lexicographic order,
+with integer entries. For $k$ mutated, incident entries change sign
+and the nonincident correction is $(|x|y+x|y|)/2$ for
+$x=B_{ik}, y=B_{kj}$. The queue uses increasing labels at each
+state and discards only exact duplicates. There is no assumed
+answer, isomorphism reduction or weight cutoff. A bit mask stores
+the attainable last vertices of paths from zero on each visited
+subset. At the full subset, an attainable last vertex with an arrow
+to zero completes the cycle.
+
+\textbf{Limits.}
+The per-input limits are 500,000 discovered states and 45 seconds,
+with the clock checked every 1,024 expansions. A limit returns
+\file{UNKNOWN} and the batch exits unsuccessfully after saving its
+results. Only exhaustion of the entire queue can return
+\file{UNREACHABLE}. Neither outcome occurred in the archived run.
+
+\newpage
+\section*{3. Reproduction and additional inputs}
+Use a fresh clone or extract the full ZIP. The recorded run used
+Python 3.11.7 and SymPy 1.14.0 on an arm64 Mac. Check the original
+files before running the programs because a new run replaces the
+outputs. From the project root use
+\begin{verbatim}
+shasum -a 256 -c SHA256SUMS
+python3 -m pip install -r requirements.txt
+python3 -B checks/run_all.py --preflight
+python3 -B checks/verify_distances.py
+python3 -B checks/run_all.py
+\end{verbatim}
+On GNU systems use \file{sha256sum -c SHA256SUMS} for the first
+command. If the download has lost its folders, run
+\file{python3 -B restore_layout.py} beside \file{SHA256SUMS}
+and use the new \file{restored/} directory. The utility checks
+each supplied file against the manifest before copying it.
+It cannot replace files removed from a download.
+
+\textbf{Frozen inputs.}
+The file \file{data/inputs.json} fixes all 1,436 signed tuples
+and their grid memberships, without distances. Its SHA-256 is
+\begin{center}\footnotesize
+\file{5380f5b04d9f92c45825ca6b3c9f1ff4d0142b40b0a0cf779b907be21954656a}
+\end{center}
+The search generates the grids directly. The verifier reads the
+frozen list from the previous experiment and checks the hash, tuple
+set and grid memberships without invoking the generator.
+The list fixes the experiment. The grid definitions on page 2
+are needed to assess coverage of the chosen families.
+
+\textbf{Replay and search.}
+Replay checks the length and endpoint of each word, using arrow
+composition and recursive cycle detection. The printed witness for
+the order-six example is checked separately. The lower bound for
+a computed minimum comes from the search. The last command above
+runs all 12 programs, including a fresh search. The unrestricted
+search took about 98 seconds, with a maximum of about 3 seconds for
+one tuple. The whole run took about 119 seconds. Timings vary by
+machine. Keep assertions enabled.
+
+\textbf{Ten additional inputs.}
+For each row we used $s_i=(-1)^{i+1}w_i$ with $w_\rho=a$,
+all other weights one. The displayed witness works for $a=2,3$.
+\begin{center}\small
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$n$ & $\rho$ & $a$ & Distance & One shortest word\\\midrule
+9&2&2,3&10&$(0,3,2,4,3,1,5,6,7,8)$\\
+9&3&2,3&9&$(2,1,3,4,2,5,6,7,8)$\\
+10&2&2,3&11&$(0,3,2,4,3,1,5,6,7,8,9)$\\
+10&3&2,3&10&$(2,1,3,4,2,5,6,7,8,9)$\\
+10&4&2,3&11&$(3,2,4,5,3,1,5,6,7,8,9)$\\\bottomrule
+\end{tabular}
+\end{center}
+Here \file{EXCLUDED_THROUGH_BUDGET} means that all admissible
+continuations within that budget were exhausted. The program then
+tries the next length. A resource limit yields \file{UNKNOWN}.
+
+\newpage
+\section*{4. Programs and mathematical statements}
+The first twelve rows are programs in \file{checks/}. The others
+are support modules. Every numerical count refers to a finite test.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.54\linewidth}@{}}
+\toprule
+Program & Statement and scope\\\midrule
+\file{independent_bfs.py} & Section 6.1. Unrestricted breadth-first search on 1,436 signed inputs.\\
+\file{verify_distances.py} & Tables 2 and 3. Replay, grid membership, counts and comparisons with equalities and lower bounds.\\
+\file{targeted.py} & Section 6.2. Ten signed inputs, using current cuts and the mixed-visit condition at equality.\\
+\file{crosscheck_targets.py} & Section 6.2. Full-matrix depth-first exclusion below each of the ten distances. Also compares bounded and unrestricted results on 50 smaller inputs.\\
+\file{kernel_checks.py} & Equation (1). 990 comparisons of arrow and packed mutation, and 120 cycle tests against permutations.\\
+\file{focused_checks.py} & Lemma 2.6, Theorem 2.7 and Lemma 3.5. Rational rescaling and 102 symbolic prefix calculations.\\
+\file{general/check_constructions.py} & Corollary 1.2, Proposition 4.1 and Table 1. Polynomial calculations for 432 positions through $n=30$.\\
+\file{extension_checks.py} & Proposition 4.2 and Theorem 4.3. 8,560 internal permutations and 1,620 construction replays.\\
+\file{oriented_boundary_checks.py} & Theorem 1.1. 398,096 short permutations through $n=8$ at $a=2$ and 6,120 upper words through $n=11$.\\
+\file{fan_directions.py} & Lemma 3.4. 1,104 blocks with one to three hubs and 708 suffixes testing fixed rows.\\
+\file{marked_tail_checks.py} & Lemmas 2.2, 3.3, 3.4 and 3.6. 692 exchanges, 170,642 admissible words on at most six polygon labels with two specified cores, and both repetition cases through $n=8$.\\
+\file{alternating_checks.py} & Lemma 5.1 and Proposition 5.2. 151,089 tail permutations, 495 local states and 38,208 candidate words.\\\midrule
+\file{arrows.py} & Full-matrix mutation by arrow composition.\\
+\file{polygon_checks.py} & Triangulations and their matrices.\\
+\file{general/polynomial_kernel.py} & Exact coefficient arithmetic in $a-2$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Equality and inequality checks.}
+The verifier checks the boundary formula at depths zero and one,
+the aligned formula and the reversed endpoint distance where
+applicable. It tests lower bounds for unit interior, alternating
+paths with variable ends and alternating paths with one heavy
+edge. There is no equality test for a conjectural general
+deep-orientation formula.
+
+\textbf{Symbolic and local tests.}
+The six prefix calculations per order in \file{focused_checks.py}
+cover both intermediate states and the four rows of equation (6)
+for $4\le n\le20$. The alternating word test tries all first
+letters and all subsequent internal permutations at every deep
+position for $n=6,7,8$ and $a=2,3$, up to global reversal.
+
+The file \file{audit/execution_manifest.json} gives start and finish
+times in UTC, package versions, file hashes, exit codes and timings.
+The overall result requires every planned program to finish with
+exit code zero. The logs are in \file{qa/}.
+\end{document}

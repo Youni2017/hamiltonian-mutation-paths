@@ -1,0 +1,1437 @@
+n,signed_weights,status,distance,word,expanded,discovered,suites
+4,"[-1, -2, -1]",EXACT,3,"[1, 2, 1]",22,44,aligned all_signs_single main_aligned boundary_orientations
+4,"[-1, 2, -1]",EXACT,4,"[0, 1, 2, 0]",28,57,alternating alternating_single all_signs_single boundary_orientations
+4,"[-1, -3, -1]",EXACT,3,"[1, 2, 1]",22,44,aligned all_signs_single main_aligned
+4,"[-1, 3, -1]",EXACT,4,"[0, 1, 2, 0]",28,57,alternating alternating_single all_signs_single
+4,"[-1, -1, -2]",EXACT,4,"[2, 3, 1, 0]",57,105,aligned unit_interior all_signs_single main_aligned boundary_orientations
+4,"[-1, 1, -2]",EXACT,5,"[1, 2, 3, 1, 0]",83,146,alternating alternating_single unit_interior all_signs_single boundary_orientations
+4,"[-1, -2, -2]",EXACT,3,"[1, 2, 1]",22,44,aligned
+4,"[-1, 2, -2]",EXACT,4,"[0, 1, 2, 0]",28,57,alternating
+4,"[-1, -3, -2]",EXACT,3,"[1, 2, 1]",22,44,aligned
+4,"[-1, 3, -2]",EXACT,4,"[0, 1, 2, 0]",28,57,alternating
+4,"[-1, -1, -3]",EXACT,4,"[2, 3, 1, 0]",57,105,aligned unit_interior all_signs_single main_aligned
+4,"[-1, 1, -3]",EXACT,5,"[1, 2, 3, 1, 0]",83,146,alternating alternating_single unit_interior all_signs_single
+4,"[-1, -2, -3]",EXACT,3,"[1, 2, 1]",22,44,aligned
+4,"[-1, 2, -3]",EXACT,4,"[0, 1, 2, 0]",28,57,alternating
+4,"[-1, -3, -3]",EXACT,3,"[1, 2, 1]",22,44,aligned
+4,"[-1, 3, -3]",EXACT,4,"[0, 1, 2, 0]",28,57,alternating
+4,"[-2, -1, -1]",EXACT,4,"[1, 0, 2, 0]",41,83,aligned unit_interior all_signs_single main_aligned boundary_orientations
+4,"[-2, 1, -1]",EXACT,5,"[0, 1, 0, 2, 1]",57,110,alternating alternating_single unit_interior all_signs_single boundary_orientations
+4,"[-2, -2, -1]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-2, 2, -1]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-2, -3, -1]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-2, 3, -1]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-2, -1, -2]",EXACT,4,"[1, 0, 2, 0]",41,88,aligned unit_interior
+4,"[-2, 1, -2]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,alternating unit_interior
+4,"[-2, -2, -2]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-2, 2, -2]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-2, -3, -2]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-2, 3, -2]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-2, -1, -3]",EXACT,4,"[1, 0, 2, 0]",41,88,aligned unit_interior extra_aligned
+4,"[-2, 1, -3]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,alternating unit_interior extra_alternating
+4,"[-2, -2, -3]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-2, 2, -3]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-2, -3, -3]",EXACT,3,"[1, 2, 1]",22,47,aligned extra_aligned
+4,"[-2, 3, -3]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating extra_alternating
+4,"[-3, -1, -1]",EXACT,4,"[1, 0, 2, 0]",41,83,aligned unit_interior all_signs_single main_aligned
+4,"[-3, 1, -1]",EXACT,5,"[0, 1, 0, 2, 1]",57,110,alternating alternating_single unit_interior all_signs_single
+4,"[-3, -2, -1]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-3, 2, -1]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-3, -3, -1]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-3, 3, -1]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-3, -1, -2]",EXACT,4,"[1, 0, 2, 0]",41,88,aligned unit_interior
+4,"[-3, 1, -2]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,alternating unit_interior
+4,"[-3, -2, -2]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-3, 2, -2]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-3, -3, -2]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-3, 3, -2]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-3, -1, -3]",EXACT,4,"[1, 0, 2, 0]",41,88,aligned unit_interior
+4,"[-3, 1, -3]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,alternating unit_interior
+4,"[-3, -2, -3]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-3, 2, -3]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-3, -3, -3]",EXACT,3,"[1, 2, 1]",22,47,aligned
+4,"[-3, 3, -3]",EXACT,4,"[0, 1, 2, 0]",28,59,alternating
+4,"[-1, -1, 2]",EXACT,5,"[1, 2, 3, 2, 0]",84,153,unit_interior all_signs_single boundary_orientations
+4,"[-1, -1, 3]",EXACT,5,"[1, 2, 3, 2, 0]",84,153,unit_interior all_signs_single
+4,"[-2, -1, 1]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior all_signs_single boundary_orientations
+4,"[-2, -1, 2]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[-2, -1, 3]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[-3, -1, 1]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior all_signs_single
+4,"[-3, -1, 2]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[-3, -1, 3]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[-1, -2, 1]",EXACT,3,"[1, 2, 0]",20,38,all_signs_single boundary_orientations
+4,"[-1, -3, 1]",EXACT,3,"[1, 2, 0]",20,38,all_signs_single
+4,"[-1, 1, 2]",EXACT,4,"[2, 3, 1, 0]",50,94,unit_interior all_signs_single boundary_orientations
+4,"[-1, 1, 3]",EXACT,4,"[2, 3, 1, 0]",50,94,unit_interior all_signs_single
+4,"[-2, 1, 1]",EXACT,5,"[0, 1, 0, 2, 0]",56,108,unit_interior all_signs_single reversed_end boundary_orientations
+4,"[-2, 1, 2]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[-2, 1, 3]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[-3, 1, 1]",EXACT,5,"[0, 1, 0, 2, 0]",56,108,unit_interior all_signs_single reversed_end
+4,"[-3, 1, 2]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[-3, 1, 3]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[-1, 2, 1]",EXACT,3,"[2, 1, 0]",21,43,all_signs_single boundary_orientations
+4,"[-1, 3, 1]",EXACT,3,"[2, 1, 0]",21,43,all_signs_single
+4,"[1, -1, -2]",EXACT,4,"[2, 3, 1, 0]",50,94,unit_interior all_signs_single boundary_orientations
+4,"[1, -1, -3]",EXACT,4,"[2, 3, 1, 0]",50,94,unit_interior all_signs_single
+4,"[2, -1, -1]",EXACT,5,"[0, 1, 0, 2, 0]",56,108,unit_interior all_signs_single boundary_orientations
+4,"[2, -1, -2]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[2, -1, -3]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[3, -1, -1]",EXACT,5,"[0, 1, 0, 2, 0]",56,108,unit_interior all_signs_single
+4,"[3, -1, -2]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[3, -1, -3]",EXACT,4,"[2, 3, 1, 0]",50,102,unit_interior
+4,"[1, -2, -1]",EXACT,3,"[2, 1, 0]",21,43,all_signs_single boundary_orientations
+4,"[1, -3, -1]",EXACT,3,"[2, 1, 0]",21,43,all_signs_single
+4,"[1, -1, 2]",EXACT,5,"[1, 2, 3, 1, 0]",83,146,unit_interior all_signs_single boundary_orientations
+4,"[1, -1, 3]",EXACT,5,"[1, 2, 3, 1, 0]",83,146,unit_interior all_signs_single
+4,"[2, -1, 1]",EXACT,5,"[0, 1, 0, 2, 1]",57,110,unit_interior all_signs_single boundary_orientations
+4,"[2, -1, 2]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,unit_interior
+4,"[2, -1, 3]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,unit_interior
+4,"[3, -1, 1]",EXACT,5,"[0, 1, 0, 2, 1]",57,110,unit_interior all_signs_single
+4,"[3, -1, 2]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,unit_interior
+4,"[3, -1, 3]",EXACT,5,"[0, 1, 0, 2, 1]",57,118,unit_interior
+4,"[1, -2, 1]",EXACT,4,"[0, 1, 2, 0]",28,57,all_signs_single boundary_orientations
+4,"[1, -3, 1]",EXACT,4,"[0, 1, 2, 0]",28,57,all_signs_single
+4,"[1, 1, -2]",EXACT,5,"[1, 2, 3, 2, 0]",84,153,unit_interior all_signs_single boundary_orientations
+4,"[1, 1, -3]",EXACT,5,"[1, 2, 3, 2, 0]",84,153,unit_interior all_signs_single
+4,"[2, 1, -1]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior all_signs_single boundary_orientations
+4,"[2, 1, -2]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[2, 1, -3]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[3, 1, -1]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior all_signs_single
+4,"[3, 1, -2]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[3, 1, -3]",EXACT,4,"[1, 0, 2, 1]",38,83,unit_interior
+4,"[1, 2, -1]",EXACT,3,"[1, 2, 0]",20,38,all_signs_single boundary_orientations
+4,"[1, 3, -1]",EXACT,3,"[1, 2, 0]",20,38,all_signs_single
+4,"[1, 1, 2]",EXACT,4,"[2, 3, 1, 0]",57,105,unit_interior all_signs_single boundary_orientations
+4,"[1, 1, 3]",EXACT,4,"[2, 3, 1, 0]",57,105,unit_interior all_signs_single
+4,"[2, 1, 1]",EXACT,4,"[1, 0, 2, 0]",41,83,unit_interior all_signs_single boundary_orientations
+4,"[2, 1, 2]",EXACT,4,"[1, 0, 2, 0]",41,88,unit_interior
+4,"[2, 1, 3]",EXACT,4,"[1, 0, 2, 0]",41,88,unit_interior
+4,"[3, 1, 1]",EXACT,4,"[1, 0, 2, 0]",41,83,unit_interior all_signs_single
+4,"[3, 1, 2]",EXACT,4,"[1, 0, 2, 0]",41,88,unit_interior
+4,"[3, 1, 3]",EXACT,4,"[1, 0, 2, 0]",41,88,unit_interior
+4,"[1, 2, 1]",EXACT,3,"[1, 2, 1]",22,44,all_signs_single boundary_orientations
+4,"[1, 3, 1]",EXACT,3,"[1, 2, 1]",22,44,all_signs_single
+4,"[-4, -1, -1]",EXACT,4,"[1, 0, 2, 0]",41,83,main_aligned
+4,"[-1, -4, -1]",EXACT,3,"[1, 2, 1]",22,44,main_aligned
+4,"[-1, -1, -4]",EXACT,4,"[2, 3, 1, 0]",57,105,main_aligned extra_aligned
+4,"[-4, 1, 1]",EXACT,5,"[0, 1, 0, 2, 0]",56,108,reversed_end
+4,"[-1, 1, -4]",EXACT,5,"[1, 2, 3, 1, 0]",83,146,extra_alternating
+4,"[-1, -3, -4]",EXACT,3,"[1, 2, 1]",22,44,extra_aligned
+4,"[-1, 3, -4]",EXACT,4,"[0, 1, 2, 0]",28,57,extra_alternating
+5,"[-1, -2, -1, -1]",EXACT,4,"[1, 2, 3, 4]",95,235,aligned all_signs_single main_aligned boundary_orientations
+5,"[-1, 2, -1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",134,322,alternating alternating_single all_signs_single boundary_orientations
+5,"[-1, -3, -1, -1]",EXACT,4,"[1, 2, 3, 4]",95,235,aligned all_signs_single main_aligned
+5,"[-1, 3, -1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",134,322,alternating alternating_single all_signs_single
+5,"[-1, -1, -2, -1]",EXACT,4,"[3, 2, 1, 0]",127,319,aligned all_signs_single main_aligned boundary_orientations
+5,"[-1, 1, -2, 1]",EXACT,5,"[1, 2, 3, 1, 0]",188,428,alternating alternating_single all_signs_single boundary_orientations
+5,"[-1, -1, -3, -1]",EXACT,4,"[3, 2, 1, 0]",127,319,aligned all_signs_single main_aligned
+5,"[-1, 1, -3, 1]",EXACT,5,"[1, 2, 3, 1, 0]",188,428,alternating alternating_single all_signs_single
+5,"[-1, -1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",322,712,aligned unit_interior all_signs_single main_aligned boundary_orientations
+5,"[-1, 1, -1, 2]",EXACT,6,"[2, 3, 4, 2, 1, 0]",507,1090,alternating alternating_single unit_interior all_signs_single boundary_orientations
+5,"[-1, -2, -1, -2]",EXACT,4,"[1, 2, 3, 4]",95,239,aligned
+5,"[-1, 2, -1, 2]",EXACT,5,"[0, 1, 2, 3, 4]",134,327,alternating
+5,"[-1, -3, -1, -2]",EXACT,4,"[1, 2, 3, 4]",95,239,aligned
+5,"[-1, 3, -1, 2]",EXACT,5,"[0, 1, 2, 3, 4]",134,327,alternating
+5,"[-1, -1, -2, -2]",EXACT,4,"[3, 2, 1, 0]",127,325,aligned
+5,"[-1, 1, -2, 2]",EXACT,5,"[1, 2, 3, 1, 0]",188,444,alternating
+5,"[-1, -1, -3, -2]",EXACT,4,"[3, 2, 1, 0]",127,325,aligned
+5,"[-1, 1, -3, 2]",EXACT,5,"[1, 2, 3, 1, 0]",188,444,alternating
+5,"[-1, -1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",322,712,aligned unit_interior all_signs_single main_aligned
+5,"[-1, 1, -1, 3]",EXACT,6,"[2, 3, 4, 2, 1, 0]",507,1090,alternating alternating_single unit_interior all_signs_single
+5,"[-1, -2, -1, -3]",EXACT,4,"[1, 2, 3, 4]",95,239,aligned
+5,"[-1, 2, -1, 3]",EXACT,5,"[0, 1, 2, 3, 4]",134,327,alternating
+5,"[-1, -3, -1, -3]",EXACT,4,"[1, 2, 3, 4]",95,239,aligned
+5,"[-1, 3, -1, 3]",EXACT,5,"[0, 1, 2, 3, 4]",134,327,alternating
+5,"[-1, -1, -2, -3]",EXACT,4,"[3, 2, 1, 0]",127,325,aligned
+5,"[-1, 1, -2, 3]",EXACT,5,"[1, 2, 3, 1, 0]",188,444,alternating
+5,"[-1, -1, -3, -3]",EXACT,4,"[3, 2, 1, 0]",127,325,aligned
+5,"[-1, 1, -3, 3]",EXACT,5,"[1, 2, 3, 1, 0]",188,444,alternating
+5,"[-2, -1, -1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",204,484,aligned unit_interior all_signs_single main_aligned boundary_orientations
+5,"[-2, 1, -1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",294,652,alternating alternating_single unit_interior all_signs_single boundary_orientations
+5,"[-2, -2, -1, -1]",EXACT,4,"[1, 2, 3, 4]",96,249,aligned
+5,"[-2, 2, -1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",135,342,alternating
+5,"[-2, -3, -1, -1]",EXACT,4,"[1, 2, 3, 4]",96,249,aligned
+5,"[-2, 3, -1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",135,342,alternating
+5,"[-2, -1, -2, -1]",EXACT,4,"[3, 2, 1, 0]",128,336,aligned
+5,"[-2, 1, -2, 1]",EXACT,5,"[1, 2, 3, 1, 0]",191,460,alternating
+5,"[-2, -1, -3, -1]",EXACT,4,"[3, 2, 1, 0]",128,336,aligned
+5,"[-2, 1, -3, 1]",EXACT,5,"[1, 2, 3, 1, 0]",191,460,alternating
+5,"[-2, -1, -1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,aligned unit_interior
+5,"[-2, 1, -1, 2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,alternating unit_interior
+5,"[-2, -2, -1, -2]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-2, 2, -1, 2]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-2, -3, -1, -2]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-2, 3, -1, 2]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-2, -1, -2, -2]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-2, 1, -2, 2]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-2, -1, -3, -2]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-2, 1, -3, 2]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-2, -1, -1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,aligned unit_interior extra_aligned
+5,"[-2, 1, -1, 3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,alternating unit_interior extra_alternating
+5,"[-2, -2, -1, -3]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-2, 2, -1, 3]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-2, -3, -1, -3]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned extra_aligned
+5,"[-2, 3, -1, 3]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating extra_alternating
+5,"[-2, -1, -2, -3]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-2, 1, -2, 3]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-2, -1, -3, -3]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned extra_aligned
+5,"[-2, 1, -3, 3]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating extra_alternating
+5,"[-3, -1, -1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",204,484,aligned unit_interior all_signs_single main_aligned
+5,"[-3, 1, -1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",294,652,alternating alternating_single unit_interior all_signs_single
+5,"[-3, -2, -1, -1]",EXACT,4,"[1, 2, 3, 4]",96,249,aligned
+5,"[-3, 2, -1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",135,342,alternating
+5,"[-3, -3, -1, -1]",EXACT,4,"[1, 2, 3, 4]",96,249,aligned
+5,"[-3, 3, -1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",135,342,alternating
+5,"[-3, -1, -2, -1]",EXACT,4,"[3, 2, 1, 0]",128,336,aligned
+5,"[-3, 1, -2, 1]",EXACT,5,"[1, 2, 3, 1, 0]",191,460,alternating
+5,"[-3, -1, -3, -1]",EXACT,4,"[3, 2, 1, 0]",128,336,aligned
+5,"[-3, 1, -3, 1]",EXACT,5,"[1, 2, 3, 1, 0]",191,460,alternating
+5,"[-3, -1, -1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,aligned unit_interior
+5,"[-3, 1, -1, 2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,alternating unit_interior
+5,"[-3, -2, -1, -2]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-3, 2, -1, 2]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-3, -3, -1, -2]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-3, 3, -1, 2]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-3, -1, -2, -2]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-3, 1, -2, 2]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-3, -1, -3, -2]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-3, 1, -3, 2]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-3, -1, -1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,aligned unit_interior
+5,"[-3, 1, -1, 3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,alternating unit_interior
+5,"[-3, -2, -1, -3]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-3, 2, -1, 3]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-3, -3, -1, -3]",EXACT,4,"[1, 2, 3, 4]",96,253,aligned
+5,"[-3, 3, -1, 3]",EXACT,5,"[0, 1, 2, 3, 4]",135,347,alternating
+5,"[-3, -1, -2, -3]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-3, 1, -2, 3]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-3, -1, -3, -3]",EXACT,4,"[3, 2, 1, 0]",128,342,aligned
+5,"[-3, 1, -3, 3]",EXACT,5,"[1, 2, 3, 1, 0]",191,476,alternating
+5,"[-1, -1, -1, 2]",EXACT,6,"[2, 3, 4, 3, 1, 0]",575,1205,unit_interior all_signs_single boundary_orientations
+5,"[-1, -1, -1, 3]",EXACT,6,"[2, 3, 4, 3, 1, 0]",575,1205,unit_interior all_signs_single
+5,"[-2, -1, -1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",191,453,unit_interior all_signs_single boundary_orientations
+5,"[-2, -1, -1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[-2, -1, -1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[-3, -1, -1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",191,453,unit_interior all_signs_single
+5,"[-3, -1, -1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[-3, -1, -1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[-1, -2, -1, 1]",EXACT,4,"[1, 2, 3, 4]",89,220,all_signs_single boundary_orientations
+5,"[-1, -3, -1, 1]",EXACT,4,"[1, 2, 3, 4]",89,220,all_signs_single
+5,"[-1, -1, -2, 1]",EXACT,4,"[2, 3, 1, 0]",108,258,all_signs_single boundary_orientations
+5,"[-1, -1, -3, 1]",EXACT,4,"[2, 3, 1, 0]",108,258,all_signs_single
+5,"[-1, -1, 1, -2]",EXACT,6,"[2, 3, 4, 2, 1, 0]",525,1107,unit_interior all_signs_single boundary_orientations
+5,"[-1, -1, 1, -3]",EXACT,6,"[2, 3, 4, 2, 1, 0]",525,1107,unit_interior all_signs_single
+5,"[-2, -1, 1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",184,434,unit_interior all_signs_single boundary_orientations
+5,"[-2, -1, 1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[-2, -1, 1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[-3, -1, 1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",184,434,unit_interior all_signs_single
+5,"[-3, -1, 1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[-3, -1, 1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[-1, -2, 1, -1]",EXACT,4,"[1, 2, 3, 4]",87,211,all_signs_single boundary_orientations
+5,"[-1, -3, 1, -1]",EXACT,4,"[1, 2, 3, 4]",87,211,all_signs_single
+5,"[-1, -1, 2, -1]",EXACT,5,"[2, 3, 2, 1, 0]",234,542,all_signs_single boundary_orientations
+5,"[-1, -1, 3, -1]",EXACT,5,"[2, 3, 2, 1, 0]",234,542,all_signs_single
+5,"[-1, -1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",272,596,unit_interior all_signs_single boundary_orientations
+5,"[-1, -1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",272,596,unit_interior all_signs_single
+5,"[-2, -1, 1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",186,443,unit_interior all_signs_single boundary_orientations
+5,"[-2, -1, 1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[-2, -1, 1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[-3, -1, 1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",186,443,unit_interior all_signs_single
+5,"[-3, -1, 1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[-3, -1, 1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[-1, -2, 1, 1]",EXACT,4,"[1, 2, 3, 4]",89,216,all_signs_single boundary_orientations
+5,"[-1, -3, 1, 1]",EXACT,4,"[1, 2, 3, 4]",89,216,all_signs_single
+5,"[-1, -1, 2, 1]",EXACT,4,"[3, 2, 1, 0]",106,256,all_signs_single boundary_orientations
+5,"[-1, -1, 3, 1]",EXACT,4,"[3, 2, 1, 0]",106,256,all_signs_single
+5,"[-1, 1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",264,583,unit_interior all_signs_single boundary_orientations
+5,"[-1, 1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",264,583,unit_interior all_signs_single
+5,"[-2, 1, -1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",300,672,unit_interior all_signs_single boundary_orientations
+5,"[-2, 1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[-2, 1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[-3, 1, -1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",300,672,unit_interior all_signs_single
+5,"[-3, 1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[-3, 1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[-1, 2, -1, -1]",EXACT,5,"[0, 1, 2, 3, 4]",139,331,all_signs_single boundary_orientations
+5,"[-1, 3, -1, -1]",EXACT,5,"[0, 1, 2, 3, 4]",139,331,all_signs_single
+5,"[-1, 1, -2, -1]",EXACT,4,"[3, 2, 1, 0]",103,248,all_signs_single boundary_orientations
+5,"[-1, 1, -3, -1]",EXACT,4,"[3, 2, 1, 0]",103,248,all_signs_single
+5,"[-1, 1, 1, -2]",EXACT,6,"[2, 3, 4, 3, 1, 0]",532,1125,unit_interior all_signs_single boundary_orientations
+5,"[-1, 1, 1, -3]",EXACT,6,"[2, 3, 4, 3, 1, 0]",532,1125,unit_interior all_signs_single
+5,"[-2, 1, 1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",302,672,unit_interior all_signs_single boundary_orientations
+5,"[-2, 1, 1, -2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[-2, 1, 1, -3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[-3, 1, 1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",302,672,unit_interior all_signs_single
+5,"[-3, 1, 1, -2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[-3, 1, 1, -3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[-1, 2, 1, -1]",EXACT,4,"[2, 1, 3, 4]",95,240,all_signs_single boundary_orientations
+5,"[-1, 3, 1, -1]",EXACT,4,"[2, 1, 3, 4]",95,240,all_signs_single
+5,"[-1, 1, 2, -1]",EXACT,4,"[2, 3, 1, 0]",96,231,all_signs_single boundary_orientations
+5,"[-1, 1, 3, -1]",EXACT,4,"[2, 3, 1, 0]",96,231,all_signs_single
+5,"[-1, 1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",294,654,unit_interior all_signs_single boundary_orientations
+5,"[-1, 1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",294,654,unit_interior all_signs_single
+5,"[-2, 1, 1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",318,706,unit_interior all_signs_single reversed_end boundary_orientations
+5,"[-2, 1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[-2, 1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[-3, 1, 1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",318,706,unit_interior all_signs_single reversed_end
+5,"[-3, 1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[-3, 1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[-1, 2, 1, 1]",EXACT,4,"[2, 1, 3, 4]",103,254,all_signs_single boundary_orientations
+5,"[-1, 3, 1, 1]",EXACT,4,"[2, 1, 3, 4]",103,254,all_signs_single
+5,"[-1, 1, 2, 1]",EXACT,4,"[3, 2, 1, 0]",116,286,all_signs_single boundary_orientations
+5,"[-1, 1, 3, 1]",EXACT,4,"[3, 2, 1, 0]",116,286,all_signs_single
+5,"[1, -1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",294,654,unit_interior all_signs_single boundary_orientations
+5,"[1, -1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",294,654,unit_interior all_signs_single
+5,"[2, -1, -1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",318,706,unit_interior all_signs_single boundary_orientations
+5,"[2, -1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[2, -1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[3, -1, -1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",318,706,unit_interior all_signs_single
+5,"[3, -1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[3, -1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",299,707,unit_interior
+5,"[1, -2, -1, -1]",EXACT,4,"[2, 1, 3, 4]",103,254,all_signs_single boundary_orientations
+5,"[1, -3, -1, -1]",EXACT,4,"[2, 1, 3, 4]",103,254,all_signs_single
+5,"[1, -1, -2, -1]",EXACT,4,"[3, 2, 1, 0]",116,286,all_signs_single boundary_orientations
+5,"[1, -1, -3, -1]",EXACT,4,"[3, 2, 1, 0]",116,286,all_signs_single
+5,"[1, -1, -1, 2]",EXACT,6,"[2, 3, 4, 3, 1, 0]",532,1125,unit_interior all_signs_single boundary_orientations
+5,"[1, -1, -1, 3]",EXACT,6,"[2, 3, 4, 3, 1, 0]",532,1125,unit_interior all_signs_single
+5,"[2, -1, -1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",302,672,unit_interior all_signs_single boundary_orientations
+5,"[2, -1, -1, 2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[2, -1, -1, 3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[3, -1, -1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",302,672,unit_interior all_signs_single
+5,"[3, -1, -1, 2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[3, -1, -1, 3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",307,725,unit_interior
+5,"[1, -2, -1, 1]",EXACT,4,"[2, 1, 3, 4]",95,240,all_signs_single boundary_orientations
+5,"[1, -3, -1, 1]",EXACT,4,"[2, 1, 3, 4]",95,240,all_signs_single
+5,"[1, -1, -2, 1]",EXACT,4,"[2, 3, 1, 0]",96,231,all_signs_single boundary_orientations
+5,"[1, -1, -3, 1]",EXACT,4,"[2, 3, 1, 0]",96,231,all_signs_single
+5,"[1, -1, 1, -2]",EXACT,6,"[2, 3, 4, 2, 1, 0]",507,1090,unit_interior all_signs_single boundary_orientations
+5,"[1, -1, 1, -3]",EXACT,6,"[2, 3, 4, 2, 1, 0]",507,1090,unit_interior all_signs_single
+5,"[2, -1, 1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",294,652,unit_interior all_signs_single boundary_orientations
+5,"[2, -1, 1, -2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,unit_interior
+5,"[2, -1, 1, -3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,unit_interior
+5,"[3, -1, 1, -1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",294,652,unit_interior all_signs_single
+5,"[3, -1, 1, -2]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,unit_interior
+5,"[3, -1, 1, -3]",EXACT,6,"[0, 1, 0, 2, 3, 4]",299,700,unit_interior
+5,"[1, -2, 1, -1]",EXACT,5,"[0, 1, 2, 3, 4]",134,322,all_signs_single boundary_orientations
+5,"[1, -3, 1, -1]",EXACT,5,"[0, 1, 2, 3, 4]",134,322,all_signs_single
+5,"[1, -1, 2, -1]",EXACT,5,"[1, 2, 3, 1, 0]",188,428,all_signs_single boundary_orientations
+5,"[1, -1, 3, -1]",EXACT,5,"[1, 2, 3, 1, 0]",188,428,all_signs_single
+5,"[1, -1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",264,583,unit_interior all_signs_single boundary_orientations
+5,"[1, -1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",264,583,unit_interior all_signs_single
+5,"[2, -1, 1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",300,672,unit_interior all_signs_single boundary_orientations
+5,"[2, -1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[2, -1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[3, -1, 1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",300,672,unit_interior all_signs_single
+5,"[3, -1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[3, -1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",269,629,unit_interior
+5,"[1, -2, 1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",139,331,all_signs_single boundary_orientations
+5,"[1, -3, 1, 1]",EXACT,5,"[0, 1, 2, 3, 4]",139,331,all_signs_single
+5,"[1, -1, 2, 1]",EXACT,4,"[3, 2, 1, 0]",103,248,all_signs_single boundary_orientations
+5,"[1, -1, 3, 1]",EXACT,4,"[3, 2, 1, 0]",103,248,all_signs_single
+5,"[1, 1, -1, -2]",EXACT,5,"[3, 4, 2, 1, 0]",272,596,unit_interior all_signs_single boundary_orientations
+5,"[1, 1, -1, -3]",EXACT,5,"[3, 4, 2, 1, 0]",272,596,unit_interior all_signs_single
+5,"[2, 1, -1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",186,443,unit_interior all_signs_single boundary_orientations
+5,"[2, 1, -1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[2, 1, -1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[3, 1, -1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",186,443,unit_interior all_signs_single
+5,"[3, 1, -1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[3, 1, -1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",189,467,unit_interior
+5,"[1, 2, -1, -1]",EXACT,4,"[1, 2, 3, 4]",89,216,all_signs_single boundary_orientations
+5,"[1, 3, -1, -1]",EXACT,4,"[1, 2, 3, 4]",89,216,all_signs_single
+5,"[1, 1, -2, -1]",EXACT,4,"[3, 2, 1, 0]",106,256,all_signs_single boundary_orientations
+5,"[1, 1, -3, -1]",EXACT,4,"[3, 2, 1, 0]",106,256,all_signs_single
+5,"[1, 1, -1, 2]",EXACT,6,"[2, 3, 4, 2, 1, 0]",525,1107,unit_interior all_signs_single boundary_orientations
+5,"[1, 1, -1, 3]",EXACT,6,"[2, 3, 4, 2, 1, 0]",525,1107,unit_interior all_signs_single
+5,"[2, 1, -1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",184,434,unit_interior all_signs_single boundary_orientations
+5,"[2, 1, -1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[2, 1, -1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[3, 1, -1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",184,434,unit_interior all_signs_single
+5,"[3, 1, -1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[3, 1, -1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",184,447,unit_interior
+5,"[1, 2, -1, 1]",EXACT,4,"[1, 2, 3, 4]",87,211,all_signs_single boundary_orientations
+5,"[1, 3, -1, 1]",EXACT,4,"[1, 2, 3, 4]",87,211,all_signs_single
+5,"[1, 1, -2, 1]",EXACT,5,"[2, 3, 2, 1, 0]",234,542,all_signs_single boundary_orientations
+5,"[1, 1, -3, 1]",EXACT,5,"[2, 3, 2, 1, 0]",234,542,all_signs_single
+5,"[1, 1, 1, -2]",EXACT,6,"[2, 3, 4, 3, 1, 0]",575,1205,unit_interior all_signs_single boundary_orientations
+5,"[1, 1, 1, -3]",EXACT,6,"[2, 3, 4, 3, 1, 0]",575,1205,unit_interior all_signs_single
+5,"[2, 1, 1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",191,453,unit_interior all_signs_single boundary_orientations
+5,"[2, 1, 1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[2, 1, 1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[3, 1, 1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",191,453,unit_interior all_signs_single
+5,"[3, 1, 1, -2]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[3, 1, 1, -3]",EXACT,5,"[1, 0, 2, 3, 4]",191,466,unit_interior
+5,"[1, 2, 1, -1]",EXACT,4,"[1, 2, 3, 4]",89,220,all_signs_single boundary_orientations
+5,"[1, 3, 1, -1]",EXACT,4,"[1, 2, 3, 4]",89,220,all_signs_single
+5,"[1, 1, 2, -1]",EXACT,4,"[2, 3, 1, 0]",108,258,all_signs_single boundary_orientations
+5,"[1, 1, 3, -1]",EXACT,4,"[2, 3, 1, 0]",108,258,all_signs_single
+5,"[1, 1, 1, 2]",EXACT,5,"[3, 4, 2, 1, 0]",322,712,unit_interior all_signs_single boundary_orientations
+5,"[1, 1, 1, 3]",EXACT,5,"[3, 4, 2, 1, 0]",322,712,unit_interior all_signs_single
+5,"[2, 1, 1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",204,484,unit_interior all_signs_single boundary_orientations
+5,"[2, 1, 1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,unit_interior
+5,"[2, 1, 1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,unit_interior
+5,"[3, 1, 1, 1]",EXACT,5,"[1, 0, 2, 3, 4]",204,484,unit_interior all_signs_single
+5,"[3, 1, 1, 2]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,unit_interior
+5,"[3, 1, 1, 3]",EXACT,5,"[1, 0, 2, 3, 4]",208,521,unit_interior
+5,"[1, 2, 1, 1]",EXACT,4,"[1, 2, 3, 4]",95,235,all_signs_single boundary_orientations
+5,"[1, 3, 1, 1]",EXACT,4,"[1, 2, 3, 4]",95,235,all_signs_single
+5,"[1, 1, 2, 1]",EXACT,4,"[3, 2, 1, 0]",127,319,all_signs_single boundary_orientations
+5,"[1, 1, 3, 1]",EXACT,4,"[3, 2, 1, 0]",127,319,all_signs_single
+5,"[-4, -1, -1, -1]",EXACT,5,"[1, 0, 2, 3, 4]",204,484,main_aligned
+5,"[-1, -4, -1, -1]",EXACT,4,"[1, 2, 3, 4]",95,235,main_aligned
+5,"[-1, -1, -4, -1]",EXACT,4,"[3, 2, 1, 0]",127,319,main_aligned
+5,"[-1, -1, -1, -4]",EXACT,5,"[3, 4, 2, 1, 0]",322,712,main_aligned extra_aligned
+5,"[-4, 1, 1, 1]",EXACT,6,"[0, 1, 0, 2, 3, 4]",318,706,reversed_end
+5,"[-1, 1, -1, 4]",EXACT,6,"[2, 3, 4, 2, 1, 0]",507,1090,extra_alternating
+5,"[-1, -3, -1, -4]",EXACT,4,"[1, 2, 3, 4]",95,239,extra_aligned
+5,"[-1, 3, -1, 4]",EXACT,5,"[0, 1, 2, 3, 4]",134,327,extra_alternating
+5,"[-1, -1, -3, -4]",EXACT,4,"[3, 2, 1, 0]",127,325,extra_aligned
+5,"[-1, 1, -3, 4]",EXACT,5,"[1, 2, 3, 1, 0]",188,444,extra_alternating
+6,"[-1, -2, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",420,1155,aligned all_signs_single main_aligned boundary_orientations
+6,"[-1, 2, -1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",607,1568,alternating alternating_single all_signs_single boundary_orientations
+6,"[-1, -3, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",420,1155,aligned all_signs_single main_aligned
+6,"[-1, 3, -1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",607,1568,alternating alternating_single all_signs_single
+6,"[-1, -1, -2, -1, -1]",EXACT,4,"[2, 3, 4, 1]",196,554,aligned all_signs_single main_aligned
+6,"[-1, 1, -2, 1, -1]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1795,4773,alternating alternating_single all_signs_single
+6,"[-1, -1, -3, -1, -1]",EXACT,4,"[2, 3, 4, 1]",196,554,aligned all_signs_single main_aligned
+6,"[-1, 1, -3, 1, -1]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1795,4773,alternating alternating_single all_signs_single
+6,"[-1, -1, -1, -2, -1]",EXACT,5,"[1, 3, 4, 5, 2]",461,1253,aligned all_signs_single main_aligned boundary_orientations
+6,"[-1, 1, -1, 2, -1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1058,2664,alternating alternating_single all_signs_single boundary_orientations
+6,"[-1, -1, -1, -3, -1]",EXACT,5,"[1, 3, 4, 5, 2]",461,1253,aligned all_signs_single main_aligned
+6,"[-1, 1, -1, 3, -1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1058,2664,alternating alternating_single all_signs_single
+6,"[-1, -1, -1, -1, -2]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1258,3146,aligned unit_interior all_signs_single main_aligned boundary_orientations
+6,"[-1, 1, -1, 1, -2]",EXACT,7,"[3, 2, 4, 5, 3, 1, 5]",2807,6560,alternating alternating_single unit_interior all_signs_single boundary_orientations
+6,"[-1, -2, -1, -1, -2]",EXACT,5,"[1, 2, 1, 4, 3]",422,1187,aligned
+6,"[-1, 2, -1, 1, -2]",EXACT,6,"[0, 1, 2, 3, 4, 5]",612,1618,alternating
+6,"[-1, -3, -1, -1, -2]",EXACT,5,"[1, 2, 1, 4, 3]",422,1187,aligned
+6,"[-1, 3, -1, 1, -2]",EXACT,6,"[0, 1, 2, 3, 4, 5]",612,1618,alternating
+6,"[-1, -1, -2, -1, -2]",EXACT,4,"[2, 3, 4, 1]",196,557,aligned
+6,"[-1, 1, -2, 1, -2]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1859,5135,alternating
+6,"[-1, -1, -3, -1, -2]",EXACT,4,"[2, 3, 4, 1]",196,557,aligned
+6,"[-1, 1, -3, 1, -2]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1859,5135,alternating
+6,"[-1, -1, -1, -2, -2]",EXACT,5,"[1, 4, 3, 2, 4]",471,1314,aligned
+6,"[-1, 1, -1, 2, -2]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1076,2797,alternating
+6,"[-1, -1, -1, -3, -2]",EXACT,5,"[1, 4, 3, 2, 4]",471,1314,aligned
+6,"[-1, 1, -1, 3, -2]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1076,2797,alternating
+6,"[-1, -1, -1, -1, -3]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1258,3146,aligned unit_interior all_signs_single main_aligned
+6,"[-1, 1, -1, 1, -3]",EXACT,7,"[3, 2, 4, 5, 3, 1, 5]",2807,6560,alternating alternating_single unit_interior all_signs_single
+6,"[-1, -2, -1, -1, -3]",EXACT,5,"[1, 2, 1, 4, 3]",422,1187,aligned
+6,"[-1, 2, -1, 1, -3]",EXACT,6,"[0, 1, 2, 3, 4, 5]",612,1618,alternating
+6,"[-1, -3, -1, -1, -3]",EXACT,5,"[1, 2, 1, 4, 3]",422,1187,aligned
+6,"[-1, 3, -1, 1, -3]",EXACT,6,"[0, 1, 2, 3, 4, 5]",612,1618,alternating
+6,"[-1, -1, -2, -1, -3]",EXACT,4,"[2, 3, 4, 1]",196,557,aligned
+6,"[-1, 1, -2, 1, -3]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1859,5135,alternating
+6,"[-1, -1, -3, -1, -3]",EXACT,4,"[2, 3, 4, 1]",196,557,aligned
+6,"[-1, 1, -3, 1, -3]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1859,5135,alternating
+6,"[-1, -1, -1, -2, -3]",EXACT,5,"[1, 4, 3, 2, 4]",471,1314,aligned
+6,"[-1, 1, -1, 2, -3]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1076,2797,alternating
+6,"[-1, -1, -1, -3, -3]",EXACT,5,"[1, 4, 3, 2, 4]",471,1314,aligned
+6,"[-1, 1, -1, 3, -3]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1076,2797,alternating
+6,"[-2, -1, -1, -1, -1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",999,2539,aligned unit_interior all_signs_single main_aligned boundary_orientations
+6,"[-2, 1, -1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1381,3373,alternating alternating_single unit_interior all_signs_single boundary_orientations
+6,"[-2, -2, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",433,1238,aligned
+6,"[-2, 2, -1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",624,1678,alternating
+6,"[-2, -3, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",433,1238,aligned
+6,"[-2, 3, -1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",624,1678,alternating
+6,"[-2, -1, -2, -1, -1]",EXACT,4,"[2, 3, 4, 1]",197,570,aligned
+6,"[-2, 1, -2, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1490,4131,alternating
+6,"[-2, -1, -3, -1, -1]",EXACT,4,"[2, 3, 4, 1]",197,570,aligned
+6,"[-2, 1, -3, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1490,4131,alternating
+6,"[-2, -1, -1, -2, -1]",EXACT,5,"[1, 3, 4, 5, 2]",475,1356,aligned
+6,"[-2, 1, -1, 2, -1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1105,2918,alternating
+6,"[-2, -1, -1, -3, -1]",EXACT,5,"[1, 3, 4, 5, 2]",475,1356,aligned
+6,"[-2, 1, -1, 3, -1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1105,2918,alternating
+6,"[-2, -1, -1, -1, -2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,aligned unit_interior
+6,"[-2, 1, -1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,alternating unit_interior
+6,"[-2, -2, -1, -1, -2]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-2, 2, -1, 1, -2]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-2, -3, -1, -1, -2]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-2, 3, -1, 1, -2]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-2, -1, -2, -1, -2]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-2, 1, -2, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-2, -1, -3, -1, -2]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-2, 1, -3, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-2, -1, -1, -2, -2]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-2, 1, -1, 2, -2]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-2, -1, -1, -3, -2]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-2, 1, -1, 3, -2]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-2, -1, -1, -1, -3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,aligned unit_interior extra_aligned
+6,"[-2, 1, -1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,alternating unit_interior extra_alternating
+6,"[-2, -2, -1, -1, -3]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-2, 2, -1, 1, -3]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-2, -3, -1, -1, -3]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned extra_aligned
+6,"[-2, 3, -1, 1, -3]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating extra_alternating
+6,"[-2, -1, -2, -1, -3]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-2, 1, -2, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-2, -1, -3, -1, -3]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned extra_aligned
+6,"[-2, 1, -3, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating extra_alternating
+6,"[-2, -1, -1, -2, -3]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-2, 1, -1, 2, -3]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-2, -1, -1, -3, -3]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned extra_aligned
+6,"[-2, 1, -1, 3, -3]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating extra_alternating
+6,"[-3, -1, -1, -1, -1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",999,2539,aligned unit_interior all_signs_single main_aligned
+6,"[-3, 1, -1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1381,3373,alternating alternating_single unit_interior all_signs_single
+6,"[-3, -2, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",433,1238,aligned
+6,"[-3, 2, -1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",624,1678,alternating
+6,"[-3, -3, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",433,1238,aligned
+6,"[-3, 3, -1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",624,1678,alternating
+6,"[-3, -1, -2, -1, -1]",EXACT,4,"[2, 3, 4, 1]",197,570,aligned
+6,"[-3, 1, -2, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1490,4131,alternating
+6,"[-3, -1, -3, -1, -1]",EXACT,4,"[2, 3, 4, 1]",197,570,aligned
+6,"[-3, 1, -3, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1490,4131,alternating
+6,"[-3, -1, -1, -2, -1]",EXACT,5,"[1, 3, 4, 5, 2]",475,1356,aligned
+6,"[-3, 1, -1, 2, -1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1105,2918,alternating
+6,"[-3, -1, -1, -3, -1]",EXACT,5,"[1, 3, 4, 5, 2]",475,1356,aligned
+6,"[-3, 1, -1, 3, -1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1105,2918,alternating
+6,"[-3, -1, -1, -1, -2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,aligned unit_interior
+6,"[-3, 1, -1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,alternating unit_interior
+6,"[-3, -2, -1, -1, -2]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-3, 2, -1, 1, -2]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-3, -3, -1, -1, -2]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-3, 3, -1, 1, -2]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-3, -1, -2, -1, -2]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-3, 1, -2, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-3, -1, -3, -1, -2]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-3, 1, -3, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-3, -1, -1, -2, -2]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-3, 1, -1, 2, -2]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-3, -1, -1, -3, -2]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-3, 1, -1, 3, -2]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-3, -1, -1, -1, -3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,aligned unit_interior
+6,"[-3, 1, -1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,alternating unit_interior
+6,"[-3, -2, -1, -1, -3]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-3, 2, -1, 1, -3]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-3, -3, -1, -1, -3]",EXACT,5,"[1, 2, 1, 4, 3]",435,1270,aligned
+6,"[-3, 3, -1, 1, -3]",EXACT,6,"[0, 1, 2, 3, 4, 5]",629,1728,alternating
+6,"[-3, -1, -2, -1, -3]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-3, 1, -2, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-3, -1, -3, -1, -3]",EXACT,4,"[2, 3, 4, 1]",197,573,aligned
+6,"[-3, 1, -3, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1540,4412,alternating
+6,"[-3, -1, -1, -2, -3]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-3, 1, -1, 2, -3]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-3, -1, -1, -3, -3]",EXACT,5,"[1, 4, 3, 2, 4]",485,1417,aligned
+6,"[-3, 1, -1, 3, -3]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1123,3051,alternating
+6,"[-1, -1, -1, -1, 2]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2690,6204,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, -1, -1, 3]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2690,6204,unit_interior all_signs_single
+6,"[-2, -1, -1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",967,2464,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, -1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[-2, -1, -1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[-3, -1, -1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",967,2464,unit_interior all_signs_single
+6,"[-3, -1, -1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[-3, -1, -1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[-1, -2, -1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",412,1130,all_signs_single boundary_orientations
+6,"[-1, -3, -1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",412,1130,all_signs_single
+6,"[-1, -1, -2, -1, 1]",EXACT,5,"[2, 3, 5, 4, 1]",539,1481,all_signs_single
+6,"[-1, -1, -3, -1, 1]",EXACT,5,"[2, 3, 5, 4, 1]",539,1481,all_signs_single
+6,"[-1, -1, -1, -2, 1]",EXACT,5,"[1, 3, 4, 2, 5]",432,1146,all_signs_single boundary_orientations
+6,"[-1, -1, -1, -3, 1]",EXACT,5,"[1, 3, 4, 2, 5]",432,1146,all_signs_single
+6,"[-1, -1, -1, 1, -2]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2476,5774,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, -1, 1, -3]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2476,5774,unit_interior all_signs_single
+6,"[-2, -1, -1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",911,2311,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, -1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[-2, -1, -1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[-3, -1, -1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",911,2311,unit_interior all_signs_single
+6,"[-3, -1, -1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[-3, -1, -1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[-1, -2, -1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",395,1063,all_signs_single boundary_orientations
+6,"[-1, -3, -1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",395,1063,all_signs_single
+6,"[-1, -1, -2, 1, -1]",EXACT,6,"[2, 1, 3, 5, 4, 1]",1206,3206,all_signs_single
+6,"[-1, -1, -3, 1, -1]",EXACT,6,"[2, 1, 3, 5, 4, 1]",1206,3206,all_signs_single
+6,"[-1, -1, -1, 2, -1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",1034,2597,all_signs_single boundary_orientations
+6,"[-1, -1, -1, 3, -1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",1034,2597,all_signs_single
+6,"[-1, -1, -1, 1, 2]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1107,2704,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, -1, 1, 3]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1107,2704,unit_interior all_signs_single
+6,"[-2, -1, -1, 1, 1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",902,2272,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, -1, 1, 2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[-2, -1, -1, 1, 3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[-3, -1, -1, 1, 1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",902,2272,unit_interior all_signs_single
+6,"[-3, -1, -1, 1, 2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[-3, -1, -1, 1, 3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[-1, -2, -1, 1, 1]",EXACT,5,"[1, 2, 1, 4, 3]",389,1046,all_signs_single boundary_orientations
+6,"[-1, -3, -1, 1, 1]",EXACT,5,"[1, 2, 1, 4, 3]",389,1046,all_signs_single
+6,"[-1, -1, -2, 1, 1]",EXACT,5,"[2, 1, 3, 4, 1]",469,1234,all_signs_single
+6,"[-1, -1, -3, 1, 1]",EXACT,5,"[2, 1, 3, 4, 1]",469,1234,all_signs_single
+6,"[-1, -1, -1, 2, 1]",EXACT,5,"[1, 4, 3, 2, 5]",424,1106,all_signs_single boundary_orientations
+6,"[-1, -1, -1, 3, 1]",EXACT,5,"[1, 4, 3, 2, 5]",424,1106,all_signs_single
+6,"[-1, -1, 1, -1, -2]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1078,2641,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, 1, -1, -3]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1078,2641,unit_interior all_signs_single
+6,"[-2, -1, 1, -1, -1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",877,2207,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, 1, -1, -2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[-2, -1, 1, -1, -3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[-3, -1, 1, -1, -1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",877,2207,unit_interior all_signs_single
+6,"[-3, -1, 1, -1, -2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[-3, -1, 1, -1, -3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[-1, -2, 1, -1, -1]",EXACT,5,"[1, 2, 0, 4, 3]",360,939,all_signs_single boundary_orientations
+6,"[-1, -3, 1, -1, -1]",EXACT,5,"[1, 2, 0, 4, 3]",360,939,all_signs_single
+6,"[-1, -1, 2, -1, -1]",EXACT,6,"[1, 2, 0, 3, 4, 2]",914,2349,all_signs_single
+6,"[-1, -1, 3, -1, -1]",EXACT,6,"[1, 2, 0, 3, 4, 2]",914,2349,all_signs_single
+6,"[-1, -1, 1, -2, -1]",EXACT,5,"[1, 4, 3, 2, 5]",416,1077,all_signs_single boundary_orientations
+6,"[-1, -1, 1, -3, -1]",EXACT,5,"[1, 4, 3, 2, 5]",416,1077,all_signs_single
+6,"[-1, -1, 1, -1, 2]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2397,5608,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, 1, -1, 3]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2397,5608,unit_interior all_signs_single
+6,"[-2, -1, 1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",866,2175,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, 1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[-2, -1, 1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[-3, -1, 1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",866,2175,unit_interior all_signs_single
+6,"[-3, -1, 1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[-3, -1, 1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[-1, -2, 1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",378,1011,all_signs_single boundary_orientations
+6,"[-1, -3, 1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",378,1011,all_signs_single
+6,"[-1, -1, 2, -1, 1]",EXACT,6,"[3, 2, 1, 3, 4, 1]",1223,3194,all_signs_single
+6,"[-1, -1, 3, -1, 1]",EXACT,6,"[3, 2, 1, 3, 4, 1]",1223,3194,all_signs_single
+6,"[-1, -1, 1, -2, 1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",998,2505,all_signs_single boundary_orientations
+6,"[-1, -1, 1, -3, 1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",998,2505,all_signs_single
+6,"[-1, -1, 1, 1, -2]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2564,5959,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, 1, 1, -3]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2564,5959,unit_interior all_signs_single
+6,"[-2, -1, 1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",903,2270,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, 1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[-2, -1, 1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[-3, -1, 1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",903,2270,unit_interior all_signs_single
+6,"[-3, -1, 1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[-3, -1, 1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[-1, -2, 1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",393,1055,all_signs_single boundary_orientations
+6,"[-1, -3, 1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",393,1055,all_signs_single
+6,"[-1, -1, 2, 1, -1]",EXACT,6,"[1, 3, 2, 0, 5, 4]",1055,2782,all_signs_single
+6,"[-1, -1, 3, 1, -1]",EXACT,6,"[1, 3, 2, 0, 5, 4]",1055,2782,all_signs_single
+6,"[-1, -1, 1, 2, -1]",EXACT,5,"[1, 3, 4, 2, 5]",415,1087,all_signs_single boundary_orientations
+6,"[-1, -1, 1, 3, -1]",EXACT,5,"[1, 3, 4, 2, 5]",415,1087,all_signs_single
+6,"[-1, -1, 1, 1, 2]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1182,2937,unit_interior all_signs_single boundary_orientations
+6,"[-1, -1, 1, 1, 3]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1182,2937,unit_interior all_signs_single
+6,"[-2, -1, 1, 1, 1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",921,2319,unit_interior all_signs_single boundary_orientations
+6,"[-2, -1, 1, 1, 2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[-2, -1, 1, 1, 3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[-3, -1, 1, 1, 1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",921,2319,unit_interior all_signs_single
+6,"[-3, -1, 1, 1, 2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[-3, -1, 1, 1, 3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[-1, -2, 1, 1, 1]",EXACT,5,"[1, 2, 0, 4, 3]",378,997,all_signs_single boundary_orientations
+6,"[-1, -3, 1, 1, 1]",EXACT,5,"[1, 2, 0, 4, 3]",378,997,all_signs_single
+6,"[-1, -1, 2, 1, 1]",EXACT,5,"[1, 3, 2, 0, 4]",415,1105,all_signs_single
+6,"[-1, -1, 3, 1, 1]",EXACT,5,"[1, 3, 2, 0, 4]",415,1105,all_signs_single
+6,"[-1, -1, 1, 2, 1]",EXACT,5,"[1, 3, 4, 5, 2]",438,1170,all_signs_single boundary_orientations
+6,"[-1, -1, 1, 3, 1]",EXACT,5,"[1, 3, 4, 5, 2]",438,1170,all_signs_single
+6,"[-1, 1, -1, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1436,3522,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, -1, -1, -3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1436,3522,unit_interior all_signs_single
+6,"[-2, 1, -1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1491,3622,unit_interior all_signs_single boundary_orientations
+6,"[-2, 1, -1, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[-2, 1, -1, -1, -3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[-3, 1, -1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1491,3622,unit_interior all_signs_single
+6,"[-3, 1, -1, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[-3, 1, -1, -1, -3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[-1, 2, -1, -1, -1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",629,1614,all_signs_single boundary_orientations
+6,"[-1, 3, -1, -1, -1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",629,1614,all_signs_single
+6,"[-1, 1, -2, -1, -1]",EXACT,6,"[0, 1, 3, 2, 0, 4]",679,1801,all_signs_single
+6,"[-1, 1, -3, -1, -1]",EXACT,6,"[0, 1, 3, 2, 0, 4]",679,1801,all_signs_single
+6,"[-1, 1, -1, -2, -1]",EXACT,5,"[4, 3, 2, 1, 0]",561,1484,all_signs_single boundary_orientations
+6,"[-1, 1, -1, -3, -1]",EXACT,5,"[4, 3, 2, 1, 0]",561,1484,all_signs_single
+6,"[-1, 1, -1, -1, 2]",EXACT,7,"[3, 4, 2, 5, 4, 1, 5]",3027,7045,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, -1, -1, 3]",EXACT,7,"[3, 4, 2, 5, 4, 1, 5]",3027,7045,unit_interior all_signs_single
+6,"[-2, 1, -1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1453,3532,unit_interior all_signs_single boundary_orientations
+6,"[-2, 1, -1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[-2, 1, -1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[-3, 1, -1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1453,3532,unit_interior all_signs_single
+6,"[-3, 1, -1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[-3, 1, -1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[-1, 2, -1, -1, 1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",637,1652,all_signs_single boundary_orientations
+6,"[-1, 3, -1, -1, 1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",637,1652,all_signs_single
+6,"[-1, 1, -2, -1, 1]",EXACT,6,"[3, 2, 1, 0, 3, 4]",1230,3243,all_signs_single
+6,"[-1, 1, -3, -1, 1]",EXACT,6,"[3, 2, 1, 0, 3, 4]",1230,3243,all_signs_single
+6,"[-1, 1, -1, -2, 1]",EXACT,5,"[3, 4, 2, 1, 0]",500,1281,all_signs_single boundary_orientations
+6,"[-1, 1, -1, -3, 1]",EXACT,5,"[3, 4, 2, 1, 0]",500,1281,all_signs_single
+6,"[-1, 1, -1, 1, 2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1310,3177,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, -1, 1, 3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1310,3177,unit_interior all_signs_single
+6,"[-2, 1, -1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1416,3453,unit_interior all_signs_single boundary_orientations
+6,"[-2, 1, -1, 1, 2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[-2, 1, -1, 1, 3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[-3, 1, -1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1416,3453,unit_interior all_signs_single
+6,"[-3, 1, -1, 1, 2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[-3, 1, -1, 1, 3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[-1, 2, -1, 1, 1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",595,1518,all_signs_single boundary_orientations
+6,"[-1, 3, -1, 1, 1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",595,1518,all_signs_single
+6,"[-1, 1, -2, 1, 1]",EXACT,6,"[2, 1, 3, 2, 0, 4]",1079,2808,all_signs_single
+6,"[-1, 1, -3, 1, 1]",EXACT,6,"[2, 1, 3, 2, 0, 4]",1079,2808,all_signs_single
+6,"[-1, 1, -1, 2, 1]",EXACT,5,"[4, 3, 2, 1, 0]",510,1307,all_signs_single boundary_orientations
+6,"[-1, 1, -1, 3, 1]",EXACT,5,"[4, 3, 2, 1, 0]",510,1307,all_signs_single
+6,"[-1, 1, 1, -1, -2]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1244,3009,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, 1, -1, -3]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1244,3009,unit_interior all_signs_single
+6,"[-2, 1, 1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1459,3532,unit_interior all_signs_single boundary_orientations
+6,"[-2, 1, 1, -1, -2]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[-2, 1, 1, -1, -3]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[-3, 1, 1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1459,3532,unit_interior all_signs_single
+6,"[-3, 1, 1, -1, -2]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[-3, 1, 1, -1, -3]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[-1, 2, 1, -1, -1]",EXACT,5,"[2, 1, 0, 4, 3]",415,1089,all_signs_single boundary_orientations
+6,"[-1, 3, 1, -1, -1]",EXACT,5,"[2, 1, 0, 4, 3]",415,1089,all_signs_single
+6,"[-1, 1, 2, -1, -1]",EXACT,6,"[0, 2, 1, 3, 4, 1]",723,1892,all_signs_single
+6,"[-1, 1, 3, -1, -1]",EXACT,6,"[0, 2, 1, 3, 4, 1]",723,1892,all_signs_single
+6,"[-1, 1, 1, -2, -1]",EXACT,5,"[2, 4, 3, 1, 4]",482,1248,all_signs_single boundary_orientations
+6,"[-1, 1, 1, -3, -1]",EXACT,5,"[2, 4, 3, 1, 4]",482,1248,all_signs_single
+6,"[-1, 1, 1, -1, 2]",EXACT,7,"[2, 5, 4, 5, 3, 1, 5]",2854,6619,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, 1, -1, 3]",EXACT,7,"[2, 5, 4, 5, 3, 1, 5]",2854,6619,unit_interior all_signs_single
+6,"[-2, 1, 1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1457,3558,unit_interior all_signs_single boundary_orientations
+6,"[-2, 1, 1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[-2, 1, 1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[-3, 1, 1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1457,3558,unit_interior all_signs_single
+6,"[-3, 1, 1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[-3, 1, 1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[-1, 2, 1, -1, 1]",EXACT,5,"[2, 1, 3, 4, 5]",441,1176,all_signs_single boundary_orientations
+6,"[-1, 3, 1, -1, 1]",EXACT,5,"[2, 1, 3, 4, 5]",441,1176,all_signs_single
+6,"[-1, 1, 2, -1, 1]",EXACT,6,"[2, 3, 1, 0, 2, 4]",1117,2884,all_signs_single
+6,"[-1, 1, 3, -1, 1]",EXACT,6,"[2, 3, 1, 0, 2, 4]",1117,2884,all_signs_single
+6,"[-1, 1, 1, -2, 1]",EXACT,6,"[2, 1, 3, 4, 1, 5]",1074,2688,all_signs_single boundary_orientations
+6,"[-1, 1, 1, -3, 1]",EXACT,6,"[2, 1, 3, 4, 1, 5]",1074,2688,all_signs_single
+6,"[-1, 1, 1, 1, -2]",EXACT,7,"[2, 5, 4, 5, 3, 1, 4]",2976,6899,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, 1, 1, -3]",EXACT,7,"[2, 5, 4, 5, 3, 1, 4]",2976,6899,unit_interior all_signs_single
+6,"[-2, 1, 1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1525,3715,unit_interior all_signs_single boundary_orientations
+6,"[-2, 1, 1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[-2, 1, 1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[-3, 1, 1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1525,3715,unit_interior all_signs_single
+6,"[-3, 1, 1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[-3, 1, 1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[-1, 2, 1, 1, -1]",EXACT,5,"[2, 1, 3, 4, 5]",455,1232,all_signs_single boundary_orientations
+6,"[-1, 3, 1, 1, -1]",EXACT,5,"[2, 1, 3, 4, 5]",455,1232,all_signs_single
+6,"[-1, 1, 2, 1, -1]",EXACT,6,"[0, 2, 3, 5, 4, 1]",805,2187,all_signs_single
+6,"[-1, 1, 3, 1, -1]",EXACT,6,"[0, 2, 3, 5, 4, 1]",805,2187,all_signs_single
+6,"[-1, 1, 1, 2, -1]",EXACT,5,"[3, 4, 2, 1, 0]",536,1402,all_signs_single boundary_orientations
+6,"[-1, 1, 1, 3, -1]",EXACT,5,"[3, 4, 2, 1, 0]",536,1402,all_signs_single
+6,"[-1, 1, 1, 1, 2]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1354,3333,unit_interior all_signs_single boundary_orientations
+6,"[-1, 1, 1, 1, 3]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1354,3333,unit_interior all_signs_single
+6,"[-2, 1, 1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1601,3847,unit_interior all_signs_single reversed_end boundary_orientations
+6,"[-2, 1, 1, 1, 2]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[-2, 1, 1, 1, 3]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[-3, 1, 1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1601,3847,unit_interior all_signs_single reversed_end
+6,"[-3, 1, 1, 1, 2]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[-3, 1, 1, 1, 3]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[-1, 2, 1, 1, 1]",EXACT,5,"[2, 1, 0, 4, 3]",449,1197,all_signs_single boundary_orientations
+6,"[-1, 3, 1, 1, 1]",EXACT,5,"[2, 1, 0, 4, 3]",449,1197,all_signs_single
+6,"[-1, 1, 2, 1, 1]",EXACT,5,"[0, 2, 3, 4, 1]",305,846,all_signs_single
+6,"[-1, 1, 3, 1, 1]",EXACT,5,"[0, 2, 3, 4, 1]",305,846,all_signs_single
+6,"[-1, 1, 1, 2, 1]",EXACT,5,"[2, 4, 3, 1, 5]",520,1387,all_signs_single boundary_orientations
+6,"[-1, 1, 1, 3, 1]",EXACT,5,"[2, 4, 3, 1, 5]",520,1387,all_signs_single
+6,"[1, -1, -1, -1, -2]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1354,3333,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, -1, -1, -3]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1354,3333,unit_interior all_signs_single
+6,"[2, -1, -1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1601,3847,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, -1, -1, -2]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[2, -1, -1, -1, -3]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[3, -1, -1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1601,3847,unit_interior all_signs_single
+6,"[3, -1, -1, -1, -2]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[3, -1, -1, -1, -3]",EXACT,6,"[2, 4, 5, 3, 1, 4]",1407,3655,unit_interior
+6,"[1, -2, -1, -1, -1]",EXACT,5,"[2, 1, 0, 4, 3]",449,1197,all_signs_single boundary_orientations
+6,"[1, -3, -1, -1, -1]",EXACT,5,"[2, 1, 0, 4, 3]",449,1197,all_signs_single
+6,"[1, -1, -2, -1, -1]",EXACT,5,"[0, 2, 3, 4, 1]",305,846,all_signs_single
+6,"[1, -1, -3, -1, -1]",EXACT,5,"[0, 2, 3, 4, 1]",305,846,all_signs_single
+6,"[1, -1, -1, -2, -1]",EXACT,5,"[2, 4, 3, 1, 5]",520,1387,all_signs_single boundary_orientations
+6,"[1, -1, -1, -3, -1]",EXACT,5,"[2, 4, 3, 1, 5]",520,1387,all_signs_single
+6,"[1, -1, -1, -1, 2]",EXACT,7,"[2, 5, 4, 5, 3, 1, 4]",2976,6899,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, -1, -1, 3]",EXACT,7,"[2, 5, 4, 5, 3, 1, 4]",2976,6899,unit_interior all_signs_single
+6,"[2, -1, -1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1525,3715,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, -1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[2, -1, -1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[3, -1, -1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1525,3715,unit_interior all_signs_single
+6,"[3, -1, -1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[3, -1, -1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1581,4059,unit_interior
+6,"[1, -2, -1, -1, 1]",EXACT,5,"[2, 1, 3, 4, 5]",455,1232,all_signs_single boundary_orientations
+6,"[1, -3, -1, -1, 1]",EXACT,5,"[2, 1, 3, 4, 5]",455,1232,all_signs_single
+6,"[1, -1, -2, -1, 1]",EXACT,6,"[0, 2, 3, 5, 4, 1]",805,2187,all_signs_single
+6,"[1, -1, -3, -1, 1]",EXACT,6,"[0, 2, 3, 5, 4, 1]",805,2187,all_signs_single
+6,"[1, -1, -1, -2, 1]",EXACT,5,"[3, 4, 2, 1, 0]",536,1402,all_signs_single boundary_orientations
+6,"[1, -1, -1, -3, 1]",EXACT,5,"[3, 4, 2, 1, 0]",536,1402,all_signs_single
+6,"[1, -1, -1, 1, -2]",EXACT,7,"[2, 5, 4, 5, 3, 1, 5]",2854,6619,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, -1, 1, -3]",EXACT,7,"[2, 5, 4, 5, 3, 1, 5]",2854,6619,unit_interior all_signs_single
+6,"[2, -1, -1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1457,3558,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, -1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[2, -1, -1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[3, -1, -1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1457,3558,unit_interior all_signs_single
+6,"[3, -1, -1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[3, -1, -1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1508,3853,unit_interior
+6,"[1, -2, -1, 1, -1]",EXACT,5,"[2, 1, 3, 4, 5]",441,1176,all_signs_single boundary_orientations
+6,"[1, -3, -1, 1, -1]",EXACT,5,"[2, 1, 3, 4, 5]",441,1176,all_signs_single
+6,"[1, -1, -2, 1, -1]",EXACT,6,"[2, 3, 1, 0, 2, 4]",1117,2884,all_signs_single
+6,"[1, -1, -3, 1, -1]",EXACT,6,"[2, 3, 1, 0, 2, 4]",1117,2884,all_signs_single
+6,"[1, -1, -1, 2, -1]",EXACT,6,"[2, 1, 3, 4, 1, 5]",1074,2688,all_signs_single boundary_orientations
+6,"[1, -1, -1, 3, -1]",EXACT,6,"[2, 1, 3, 4, 1, 5]",1074,2688,all_signs_single
+6,"[1, -1, -1, 1, 2]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1244,3009,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, -1, 1, 3]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1244,3009,unit_interior all_signs_single
+6,"[2, -1, -1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1459,3532,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, -1, 1, 2]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[2, -1, -1, 1, 3]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[3, -1, -1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1459,3532,unit_interior all_signs_single
+6,"[3, -1, -1, 1, 2]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[3, -1, -1, 1, 3]",EXACT,6,"[2, 4, 5, 3, 1, 5]",1296,3309,unit_interior
+6,"[1, -2, -1, 1, 1]",EXACT,5,"[2, 1, 0, 4, 3]",415,1089,all_signs_single boundary_orientations
+6,"[1, -3, -1, 1, 1]",EXACT,5,"[2, 1, 0, 4, 3]",415,1089,all_signs_single
+6,"[1, -1, -2, 1, 1]",EXACT,6,"[0, 2, 1, 3, 4, 1]",723,1892,all_signs_single
+6,"[1, -1, -3, 1, 1]",EXACT,6,"[0, 2, 1, 3, 4, 1]",723,1892,all_signs_single
+6,"[1, -1, -1, 2, 1]",EXACT,5,"[2, 4, 3, 1, 4]",482,1248,all_signs_single boundary_orientations
+6,"[1, -1, -1, 3, 1]",EXACT,5,"[2, 4, 3, 1, 4]",482,1248,all_signs_single
+6,"[1, -1, 1, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1310,3177,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, 1, -1, -3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1310,3177,unit_interior all_signs_single
+6,"[2, -1, 1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1416,3453,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, 1, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[2, -1, 1, -1, -3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[3, -1, 1, -1, -1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1416,3453,unit_interior all_signs_single
+6,"[3, -1, 1, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[3, -1, 1, -1, -3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1360,3457,unit_interior
+6,"[1, -2, 1, -1, -1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",595,1518,all_signs_single boundary_orientations
+6,"[1, -3, 1, -1, -1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",595,1518,all_signs_single
+6,"[1, -1, 2, -1, -1]",EXACT,6,"[2, 1, 3, 2, 0, 4]",1079,2808,all_signs_single
+6,"[1, -1, 3, -1, -1]",EXACT,6,"[2, 1, 3, 2, 0, 4]",1079,2808,all_signs_single
+6,"[1, -1, 1, -2, -1]",EXACT,5,"[4, 3, 2, 1, 0]",510,1307,all_signs_single boundary_orientations
+6,"[1, -1, 1, -3, -1]",EXACT,5,"[4, 3, 2, 1, 0]",510,1307,all_signs_single
+6,"[1, -1, 1, -1, 2]",EXACT,7,"[3, 2, 4, 5, 3, 1, 5]",2807,6560,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, 1, -1, 3]",EXACT,7,"[3, 2, 4, 5, 3, 1, 5]",2807,6560,unit_interior all_signs_single
+6,"[2, -1, 1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1381,3373,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, 1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,unit_interior
+6,"[2, -1, 1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,unit_interior
+6,"[3, -1, 1, -1, 1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1381,3373,unit_interior all_signs_single
+6,"[3, -1, 1, -1, 2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,unit_interior
+6,"[3, -1, 1, -1, 3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1431,3652,unit_interior
+6,"[1, -2, 1, -1, 1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",607,1568,all_signs_single boundary_orientations
+6,"[1, -3, 1, -1, 1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",607,1568,all_signs_single
+6,"[1, -1, 2, -1, 1]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1795,4773,all_signs_single
+6,"[1, -1, 3, -1, 1]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1795,4773,all_signs_single
+6,"[1, -1, 1, -2, 1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1058,2664,all_signs_single boundary_orientations
+6,"[1, -1, 1, -3, 1]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1058,2664,all_signs_single
+6,"[1, -1, 1, 1, -2]",EXACT,7,"[3, 4, 2, 5, 4, 1, 5]",3027,7045,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, 1, 1, -3]",EXACT,7,"[3, 4, 2, 5, 4, 1, 5]",3027,7045,unit_interior all_signs_single
+6,"[2, -1, 1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1453,3532,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, 1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[2, -1, 1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[3, -1, 1, 1, -1]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1453,3532,unit_interior all_signs_single
+6,"[3, -1, 1, 1, -2]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[3, -1, 1, 1, -3]",EXACT,7,"[0, 1, 0, 2, 3, 4, 5]",1510,3863,unit_interior
+6,"[1, -2, 1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",637,1652,all_signs_single boundary_orientations
+6,"[1, -3, 1, 1, -1]",EXACT,6,"[0, 1, 2, 3, 4, 5]",637,1652,all_signs_single
+6,"[1, -1, 2, 1, -1]",EXACT,6,"[3, 2, 1, 0, 3, 4]",1230,3243,all_signs_single
+6,"[1, -1, 3, 1, -1]",EXACT,6,"[3, 2, 1, 0, 3, 4]",1230,3243,all_signs_single
+6,"[1, -1, 1, 2, -1]",EXACT,5,"[3, 4, 2, 1, 0]",500,1281,all_signs_single boundary_orientations
+6,"[1, -1, 1, 3, -1]",EXACT,5,"[3, 4, 2, 1, 0]",500,1281,all_signs_single
+6,"[1, -1, 1, 1, 2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1436,3522,unit_interior all_signs_single boundary_orientations
+6,"[1, -1, 1, 1, 3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1436,3522,unit_interior all_signs_single
+6,"[2, -1, 1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1491,3622,unit_interior all_signs_single boundary_orientations
+6,"[2, -1, 1, 1, 2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[2, -1, 1, 1, 3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[3, -1, 1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 1, 4, 3]",1491,3622,unit_interior all_signs_single
+6,"[3, -1, 1, 1, 2]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[3, -1, 1, 1, 3]",EXACT,6,"[4, 5, 3, 2, 1, 0]",1484,3805,unit_interior
+6,"[1, -2, 1, 1, 1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",629,1614,all_signs_single boundary_orientations
+6,"[1, -3, 1, 1, 1]",EXACT,6,"[0, 1, 2, 0, 4, 3]",629,1614,all_signs_single
+6,"[1, -1, 2, 1, 1]",EXACT,6,"[0, 1, 3, 2, 0, 4]",679,1801,all_signs_single
+6,"[1, -1, 3, 1, 1]",EXACT,6,"[0, 1, 3, 2, 0, 4]",679,1801,all_signs_single
+6,"[1, -1, 1, 2, 1]",EXACT,5,"[4, 3, 2, 1, 0]",561,1484,all_signs_single boundary_orientations
+6,"[1, -1, 1, 3, 1]",EXACT,5,"[4, 3, 2, 1, 0]",561,1484,all_signs_single
+6,"[1, 1, -1, -1, -2]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1182,2937,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, -1, -1, -3]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1182,2937,unit_interior all_signs_single
+6,"[2, 1, -1, -1, -1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",921,2319,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, -1, -1, -2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[2, 1, -1, -1, -3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[3, 1, -1, -1, -1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",921,2319,unit_interior all_signs_single
+6,"[3, 1, -1, -1, -2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[3, 1, -1, -1, -3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",952,2518,unit_interior
+6,"[1, 2, -1, -1, -1]",EXACT,5,"[1, 2, 0, 4, 3]",378,997,all_signs_single boundary_orientations
+6,"[1, 3, -1, -1, -1]",EXACT,5,"[1, 2, 0, 4, 3]",378,997,all_signs_single
+6,"[1, 1, -2, -1, -1]",EXACT,5,"[1, 3, 2, 0, 4]",415,1105,all_signs_single
+6,"[1, 1, -3, -1, -1]",EXACT,5,"[1, 3, 2, 0, 4]",415,1105,all_signs_single
+6,"[1, 1, -1, -2, -1]",EXACT,5,"[1, 3, 4, 5, 2]",438,1170,all_signs_single boundary_orientations
+6,"[1, 1, -1, -3, -1]",EXACT,5,"[1, 3, 4, 5, 2]",438,1170,all_signs_single
+6,"[1, 1, -1, -1, 2]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2564,5959,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, -1, -1, 3]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2564,5959,unit_interior all_signs_single
+6,"[2, 1, -1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",903,2270,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, -1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[2, 1, -1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[3, 1, -1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",903,2270,unit_interior all_signs_single
+6,"[3, 1, -1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[3, 1, -1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",913,2372,unit_interior
+6,"[1, 2, -1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",393,1055,all_signs_single boundary_orientations
+6,"[1, 3, -1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",393,1055,all_signs_single
+6,"[1, 1, -2, -1, 1]",EXACT,6,"[1, 3, 2, 0, 5, 4]",1055,2782,all_signs_single
+6,"[1, 1, -3, -1, 1]",EXACT,6,"[1, 3, 2, 0, 5, 4]",1055,2782,all_signs_single
+6,"[1, 1, -1, -2, 1]",EXACT,5,"[1, 3, 4, 2, 5]",415,1087,all_signs_single boundary_orientations
+6,"[1, 1, -1, -3, 1]",EXACT,5,"[1, 3, 4, 2, 5]",415,1087,all_signs_single
+6,"[1, 1, -1, 1, -2]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2397,5608,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, -1, 1, -3]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2397,5608,unit_interior all_signs_single
+6,"[2, 1, -1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",866,2175,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, -1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[2, 1, -1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[3, 1, -1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",866,2175,unit_interior all_signs_single
+6,"[3, 1, -1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[3, 1, -1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",876,2265,unit_interior
+6,"[1, 2, -1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",378,1011,all_signs_single boundary_orientations
+6,"[1, 3, -1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",378,1011,all_signs_single
+6,"[1, 1, -2, 1, -1]",EXACT,6,"[3, 2, 1, 3, 4, 1]",1223,3194,all_signs_single
+6,"[1, 1, -3, 1, -1]",EXACT,6,"[3, 2, 1, 3, 4, 1]",1223,3194,all_signs_single
+6,"[1, 1, -1, 2, -1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",998,2505,all_signs_single boundary_orientations
+6,"[1, 1, -1, 3, -1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",998,2505,all_signs_single
+6,"[1, 1, -1, 1, 2]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1078,2641,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, -1, 1, 3]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1078,2641,unit_interior all_signs_single
+6,"[2, 1, -1, 1, 1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",877,2207,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, -1, 1, 2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[2, 1, -1, 1, 3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[3, 1, -1, 1, 1]",EXACT,6,"[1, 0, 2, 1, 4, 3]",877,2207,unit_interior all_signs_single
+6,"[3, 1, -1, 1, 2]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[3, 1, -1, 1, 3]",EXACT,6,"[1, 0, 2, 1, 4, 3]",901,2354,unit_interior
+6,"[1, 2, -1, 1, 1]",EXACT,5,"[1, 2, 0, 4, 3]",360,939,all_signs_single boundary_orientations
+6,"[1, 3, -1, 1, 1]",EXACT,5,"[1, 2, 0, 4, 3]",360,939,all_signs_single
+6,"[1, 1, -2, 1, 1]",EXACT,6,"[1, 2, 0, 3, 4, 2]",914,2349,all_signs_single
+6,"[1, 1, -3, 1, 1]",EXACT,6,"[1, 2, 0, 3, 4, 2]",914,2349,all_signs_single
+6,"[1, 1, -1, 2, 1]",EXACT,5,"[1, 4, 3, 2, 5]",416,1077,all_signs_single boundary_orientations
+6,"[1, 1, -1, 3, 1]",EXACT,5,"[1, 4, 3, 2, 5]",416,1077,all_signs_single
+6,"[1, 1, 1, -1, -2]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1107,2704,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, 1, -1, -3]",EXACT,6,"[1, 4, 5, 3, 2, 4]",1107,2704,unit_interior all_signs_single
+6,"[2, 1, 1, -1, -1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",902,2272,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, 1, -1, -2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[2, 1, 1, -1, -3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[3, 1, 1, -1, -1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",902,2272,unit_interior all_signs_single
+6,"[3, 1, 1, -1, -2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[3, 1, 1, -1, -3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",923,2412,unit_interior
+6,"[1, 2, 1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",389,1046,all_signs_single boundary_orientations
+6,"[1, 3, 1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",389,1046,all_signs_single
+6,"[1, 1, 2, -1, -1]",EXACT,5,"[2, 1, 3, 4, 1]",469,1234,all_signs_single
+6,"[1, 1, 3, -1, -1]",EXACT,5,"[2, 1, 3, 4, 1]",469,1234,all_signs_single
+6,"[1, 1, 1, -2, -1]",EXACT,5,"[1, 4, 3, 2, 5]",424,1106,all_signs_single boundary_orientations
+6,"[1, 1, 1, -3, -1]",EXACT,5,"[1, 4, 3, 2, 5]",424,1106,all_signs_single
+6,"[1, 1, 1, -1, 2]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2476,5774,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, 1, -1, 3]",EXACT,7,"[1, 3, 4, 5, 3, 2, 4]",2476,5774,unit_interior all_signs_single
+6,"[2, 1, 1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",911,2311,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, 1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[2, 1, 1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[3, 1, 1, -1, 1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",911,2311,unit_interior all_signs_single
+6,"[3, 1, 1, -1, 2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[3, 1, 1, -1, 3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",921,2400,unit_interior
+6,"[1, 2, 1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",395,1063,all_signs_single boundary_orientations
+6,"[1, 3, 1, -1, 1]",EXACT,5,"[1, 2, 3, 4, 5]",395,1063,all_signs_single
+6,"[1, 1, 2, -1, 1]",EXACT,6,"[2, 1, 3, 5, 4, 1]",1206,3206,all_signs_single
+6,"[1, 1, 3, -1, 1]",EXACT,6,"[2, 1, 3, 5, 4, 1]",1206,3206,all_signs_single
+6,"[1, 1, 1, -2, 1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",1034,2597,all_signs_single boundary_orientations
+6,"[1, 1, 1, -3, 1]",EXACT,6,"[1, 3, 4, 3, 2, 5]",1034,2597,all_signs_single
+6,"[1, 1, 1, 1, -2]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2690,6204,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, 1, 1, -3]",EXACT,7,"[1, 3, 4, 5, 4, 2, 3]",2690,6204,unit_interior all_signs_single
+6,"[2, 1, 1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",967,2464,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, 1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[2, 1, 1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[3, 1, 1, 1, -1]",EXACT,6,"[1, 0, 2, 3, 4, 5]",967,2464,unit_interior all_signs_single
+6,"[3, 1, 1, 1, -2]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[3, 1, 1, 1, -3]",EXACT,6,"[1, 0, 2, 3, 4, 5]",977,2565,unit_interior
+6,"[1, 2, 1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",412,1130,all_signs_single boundary_orientations
+6,"[1, 3, 1, 1, -1]",EXACT,5,"[1, 2, 3, 4, 5]",412,1130,all_signs_single
+6,"[1, 1, 2, 1, -1]",EXACT,5,"[2, 3, 5, 4, 1]",539,1481,all_signs_single
+6,"[1, 1, 3, 1, -1]",EXACT,5,"[2, 3, 5, 4, 1]",539,1481,all_signs_single
+6,"[1, 1, 1, 2, -1]",EXACT,5,"[1, 3, 4, 2, 5]",432,1146,all_signs_single boundary_orientations
+6,"[1, 1, 1, 3, -1]",EXACT,5,"[1, 3, 4, 2, 5]",432,1146,all_signs_single
+6,"[1, 1, 1, 1, 2]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1258,3146,unit_interior all_signs_single boundary_orientations
+6,"[1, 1, 1, 1, 3]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1258,3146,unit_interior all_signs_single
+6,"[2, 1, 1, 1, 1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",999,2539,unit_interior all_signs_single boundary_orientations
+6,"[2, 1, 1, 1, 2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,unit_interior
+6,"[2, 1, 1, 1, 3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,unit_interior
+6,"[3, 1, 1, 1, 1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",999,2539,unit_interior all_signs_single
+6,"[3, 1, 1, 1, 2]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,unit_interior
+6,"[3, 1, 1, 1, 3]",EXACT,6,"[1, 0, 2, 0, 4, 3]",1030,2765,unit_interior
+6,"[1, 2, 1, 1, 1]",EXACT,5,"[1, 2, 1, 4, 3]",420,1155,all_signs_single boundary_orientations
+6,"[1, 3, 1, 1, 1]",EXACT,5,"[1, 2, 1, 4, 3]",420,1155,all_signs_single
+6,"[1, 1, 2, 1, 1]",EXACT,4,"[2, 3, 4, 1]",196,554,all_signs_single
+6,"[1, 1, 3, 1, 1]",EXACT,4,"[2, 3, 4, 1]",196,554,all_signs_single
+6,"[1, 1, 1, 2, 1]",EXACT,5,"[1, 3, 4, 5, 2]",461,1253,all_signs_single boundary_orientations
+6,"[1, 1, 1, 3, 1]",EXACT,5,"[1, 3, 4, 5, 2]",461,1253,all_signs_single
+6,"[-4, -1, -1, -1, -1]",EXACT,6,"[1, 0, 2, 0, 4, 3]",999,2539,main_aligned
+6,"[-1, -4, -1, -1, -1]",EXACT,5,"[1, 2, 1, 4, 3]",420,1155,main_aligned
+6,"[-1, -1, -4, -1, -1]",EXACT,4,"[2, 3, 4, 1]",196,554,main_aligned
+6,"[-1, -1, -1, -4, -1]",EXACT,5,"[1, 3, 4, 5, 2]",461,1253,main_aligned
+6,"[-1, -1, -1, -1, -4]",EXACT,6,"[1, 4, 5, 3, 2, 5]",1258,3146,main_aligned extra_aligned
+6,"[-4, 1, 1, 1, 1]",EXACT,7,"[0, 1, 0, 2, 0, 4, 3]",1601,3847,reversed_end
+6,"[-1, 1, -1, 1, -4]",EXACT,7,"[3, 2, 4, 5, 3, 1, 5]",2807,6560,extra_alternating
+6,"[-1, -3, -1, -1, -4]",EXACT,5,"[1, 2, 1, 4, 3]",422,1187,extra_aligned
+6,"[-1, 3, -1, 1, -4]",EXACT,6,"[0, 1, 2, 3, 4, 5]",612,1618,extra_alternating
+6,"[-1, -1, -3, -1, -4]",EXACT,4,"[2, 3, 4, 1]",196,557,extra_aligned
+6,"[-1, 1, -3, 1, -4]",EXACT,7,"[0, 3, 2, 1, 3, 4, 1]",1859,5135,extra_alternating
+6,"[-1, -1, -1, -3, -4]",EXACT,5,"[1, 4, 3, 2, 4]",471,1314,extra_aligned
+6,"[-1, 1, -1, 3, -4]",EXACT,6,"[2, 1, 3, 4, 2, 5]",1076,2797,extra_alternating
+7,"[-1, -2, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2113,6235,aligned main_aligned boundary_orientations
+7,"[-1, 2, -1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",2989,8183,alternating alternating_single boundary_orientations
+7,"[-1, -3, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2113,6235,aligned main_aligned
+7,"[-1, 3, -1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",2989,8183,alternating alternating_single
+7,"[-1, -1, -2, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",918,2788,aligned main_aligned
+7,"[-1, 1, -2, 1, -1, 1]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6665,18866,alternating alternating_single
+7,"[-1, -1, -3, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",918,2788,aligned main_aligned
+7,"[-1, 1, -3, 1, -1, 1]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6665,18866,alternating alternating_single
+7,"[-1, -1, -1, -2, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1023,3073,aligned main_aligned
+7,"[-1, 1, -1, 2, -1, 1]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5294,14565,alternating alternating_single
+7,"[-1, -1, -1, -3, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1023,3073,aligned main_aligned
+7,"[-1, 1, -1, 3, -1, 1]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5294,14565,alternating alternating_single
+7,"[-1, -1, -1, -1, -2, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3264,9547,aligned main_aligned boundary_orientations
+7,"[-1, 1, -1, 1, -2, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6225,16768,alternating alternating_single boundary_orientations
+7,"[-1, -1, -1, -1, -3, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3264,9547,aligned main_aligned
+7,"[-1, 1, -1, 1, -3, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6225,16768,alternating alternating_single
+7,"[-1, -1, -1, -1, -1, -2]",EXACT,7,"[5, 4, 6, 3, 2, 1, 4]",9147,24241,aligned main_aligned boundary_orientations
+7,"[-1, 1, -1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16246,40536,alternating alternating_single boundary_orientations
+7,"[-1, -2, -1, -1, -1, -2]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2144,6489,aligned
+7,"[-1, 2, -1, 1, -1, 2]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3040,8519,alternating
+7,"[-1, -3, -1, -1, -1, -2]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2144,6489,aligned
+7,"[-1, 3, -1, 1, -1, 2]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3040,8519,alternating
+7,"[-1, -1, -2, -1, -1, -2]",EXACT,5,"[2, 3, 4, 5, 1]",921,2832,aligned
+7,"[-1, 1, -2, 1, -1, 2]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6883,20050,alternating
+7,"[-1, -1, -3, -1, -1, -2]",EXACT,5,"[2, 3, 4, 5, 1]",921,2832,aligned
+7,"[-1, 1, -3, 1, -1, 2]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6883,20050,alternating
+7,"[-1, -1, -1, -2, -1, -2]",EXACT,5,"[3, 4, 2, 1, 5]",1027,3129,aligned
+7,"[-1, 1, -1, 2, -1, 2]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5438,15386,alternating
+7,"[-1, -1, -1, -3, -1, -2]",EXACT,5,"[3, 4, 2, 1, 5]",1027,3129,aligned
+7,"[-1, 1, -1, 3, -1, 2]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5438,15386,alternating
+7,"[-1, -1, -1, -1, -2, -2]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3326,9968,aligned
+7,"[-1, 1, -1, 1, -2, 2]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6413,17748,alternating
+7,"[-1, -1, -1, -1, -3, -2]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3326,9968,aligned
+7,"[-1, 1, -1, 1, -3, 2]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6413,17748,alternating
+7,"[-1, -1, -1, -1, -1, -3]",EXACT,7,"[5, 4, 6, 3, 2, 1, 4]",9147,24241,aligned main_aligned
+7,"[-1, 1, -1, 1, -1, 3]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16246,40536,alternating alternating_single
+7,"[-1, -2, -1, -1, -1, -3]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2144,6489,aligned
+7,"[-1, 2, -1, 1, -1, 3]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3040,8519,alternating
+7,"[-1, -3, -1, -1, -1, -3]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2144,6489,aligned
+7,"[-1, 3, -1, 1, -1, 3]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3040,8519,alternating
+7,"[-1, -1, -2, -1, -1, -3]",EXACT,5,"[2, 3, 4, 5, 1]",921,2832,aligned
+7,"[-1, 1, -2, 1, -1, 3]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6883,20050,alternating
+7,"[-1, -1, -3, -1, -1, -3]",EXACT,5,"[2, 3, 4, 5, 1]",921,2832,aligned
+7,"[-1, 1, -3, 1, -1, 3]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6883,20050,alternating
+7,"[-1, -1, -1, -2, -1, -3]",EXACT,5,"[3, 4, 2, 1, 5]",1027,3129,aligned
+7,"[-1, 1, -1, 2, -1, 3]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5438,15386,alternating
+7,"[-1, -1, -1, -3, -1, -3]",EXACT,5,"[3, 4, 2, 1, 5]",1027,3129,aligned
+7,"[-1, 1, -1, 3, -1, 3]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5438,15386,alternating
+7,"[-1, -1, -1, -1, -2, -3]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3326,9968,aligned
+7,"[-1, 1, -1, 1, -2, 3]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6413,17748,alternating
+7,"[-1, -1, -1, -1, -3, -3]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3326,9968,aligned
+7,"[-1, 1, -1, 1, -3, 3]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6413,17748,alternating
+7,"[-2, -1, -1, -1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5195,14158,aligned main_aligned boundary_orientations
+7,"[-2, 1, -1, 1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7105,18370,alternating alternating_single boundary_orientations
+7,"[-2, -2, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2201,6708,aligned
+7,"[-2, 2, -1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3108,8773,alternating
+7,"[-2, -3, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2201,6708,aligned
+7,"[-2, 3, -1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3108,8773,alternating
+7,"[-2, -1, -2, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",933,2913,aligned
+7,"[-2, 1, -2, 1, -1, 1]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6998,20531,alternating
+7,"[-2, -1, -3, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",933,2913,aligned
+7,"[-2, 1, -3, 1, -1, 1]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6998,20531,alternating
+7,"[-2, -1, -1, -2, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1038,3200,aligned
+7,"[-2, 1, -1, 2, -1, 1]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5601,16042,alternating
+7,"[-2, -1, -1, -3, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1038,3200,aligned
+7,"[-2, 1, -1, 3, -1, 1]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5601,16042,alternating
+7,"[-2, -1, -1, -1, -2, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3391,10341,aligned
+7,"[-2, 1, -1, 1, -2, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6554,18373,alternating
+7,"[-2, -1, -1, -1, -3, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3391,10341,aligned
+7,"[-2, 1, -1, 1, -3, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6554,18373,alternating
+7,"[-2, -1, -1, -1, -1, -2]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5435,15588,aligned
+7,"[-2, 1, -1, 1, -1, 2]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7436,20006,alternating
+7,"[-2, -2, -1, -1, -1, -2]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-2, 2, -1, 1, -1, 2]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-2, -3, -1, -1, -1, -2]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-2, 3, -1, 1, -1, 2]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-2, -1, -2, -1, -1, -2]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-2, 1, -2, 1, -1, 2]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-2, -1, -3, -1, -1, -2]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-2, 1, -3, 1, -1, 2]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-2, -1, -1, -2, -1, -2]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-2, 1, -1, 2, -1, 2]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-2, -1, -1, -3, -1, -2]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-2, 1, -1, 3, -1, 2]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-2, -1, -1, -1, -2, -2]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-2, 1, -1, 1, -2, 2]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-2, -1, -1, -1, -3, -2]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-2, 1, -1, 1, -3, 2]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-2, -1, -1, -1, -1, -3]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5435,15588,aligned extra_aligned
+7,"[-2, 1, -1, 1, -1, 3]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7436,20006,alternating extra_alternating
+7,"[-2, -2, -1, -1, -1, -3]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-2, 2, -1, 1, -1, 3]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-2, -3, -1, -1, -1, -3]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned extra_aligned
+7,"[-2, 3, -1, 1, -1, 3]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating extra_alternating
+7,"[-2, -1, -2, -1, -1, -3]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-2, 1, -2, 1, -1, 3]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-2, -1, -3, -1, -1, -3]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned extra_aligned
+7,"[-2, 1, -3, 1, -1, 3]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating extra_alternating
+7,"[-2, -1, -1, -2, -1, -3]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-2, 1, -1, 2, -1, 3]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-2, -1, -1, -3, -1, -3]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned extra_aligned
+7,"[-2, 1, -1, 3, -1, 3]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating extra_alternating
+7,"[-2, -1, -1, -1, -2, -3]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-2, 1, -1, 1, -2, 3]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-2, -1, -1, -1, -3, -3]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned extra_aligned
+7,"[-2, 1, -1, 1, -3, 3]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating extra_alternating
+7,"[-3, -1, -1, -1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5195,14158,aligned main_aligned
+7,"[-3, 1, -1, 1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7105,18370,alternating alternating_single
+7,"[-3, -2, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2201,6708,aligned
+7,"[-3, 2, -1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3108,8773,alternating
+7,"[-3, -3, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2201,6708,aligned
+7,"[-3, 3, -1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3108,8773,alternating
+7,"[-3, -1, -2, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",933,2913,aligned
+7,"[-3, 1, -2, 1, -1, 1]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6998,20531,alternating
+7,"[-3, -1, -3, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",933,2913,aligned
+7,"[-3, 1, -3, 1, -1, 1]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6998,20531,alternating
+7,"[-3, -1, -1, -2, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1038,3200,aligned
+7,"[-3, 1, -1, 2, -1, 1]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5601,16042,alternating
+7,"[-3, -1, -1, -3, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1038,3200,aligned
+7,"[-3, 1, -1, 3, -1, 1]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5601,16042,alternating
+7,"[-3, -1, -1, -1, -2, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3391,10341,aligned
+7,"[-3, 1, -1, 1, -2, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6554,18373,alternating
+7,"[-3, -1, -1, -1, -3, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3391,10341,aligned
+7,"[-3, 1, -1, 1, -3, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6554,18373,alternating
+7,"[-3, -1, -1, -1, -1, -2]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5435,15588,aligned
+7,"[-3, 1, -1, 1, -1, 2]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7436,20006,alternating
+7,"[-3, -2, -1, -1, -1, -2]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-3, 2, -1, 1, -1, 2]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-3, -3, -1, -1, -1, -2]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-3, 3, -1, 1, -1, 2]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-3, -1, -2, -1, -1, -2]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-3, 1, -2, 1, -1, 2]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-3, -1, -3, -1, -1, -2]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-3, 1, -3, 1, -1, 2]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-3, -1, -1, -2, -1, -2]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-3, 1, -1, 2, -1, 2]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-3, -1, -1, -3, -1, -2]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-3, 1, -1, 3, -1, 2]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-3, -1, -1, -1, -2, -2]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-3, 1, -1, 1, -2, 2]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-3, -1, -1, -1, -3, -2]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-3, 1, -1, 1, -3, 2]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-3, -1, -1, -1, -1, -3]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5435,15588,aligned
+7,"[-3, 1, -1, 1, -1, 3]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7436,20006,alternating
+7,"[-3, -2, -1, -1, -1, -3]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-3, 2, -1, 1, -1, 3]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-3, -3, -1, -1, -1, -3]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2232,6962,aligned
+7,"[-3, 3, -1, 1, -1, 3]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3159,9109,alternating
+7,"[-3, -1, -2, -1, -1, -3]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-3, 1, -2, 1, -1, 3]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-3, -1, -3, -1, -1, -3]",EXACT,5,"[2, 3, 4, 5, 1]",936,2957,aligned
+7,"[-3, 1, -3, 1, -1, 3]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",7216,21715,alternating
+7,"[-3, -1, -1, -2, -1, -3]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-3, 1, -1, 2, -1, 3]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-3, -1, -1, -3, -1, -3]",EXACT,5,"[3, 4, 2, 1, 5]",1042,3256,aligned
+7,"[-3, 1, -1, 3, -1, 3]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5745,16863,alternating
+7,"[-3, -1, -1, -1, -2, -3]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-3, 1, -1, 1, -2, 3]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-3, -1, -1, -1, -3, -3]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3453,10762,aligned
+7,"[-3, 1, -1, 1, -3, 3]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6742,19353,alternating
+7,"[-2, 1, 1, 1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8795,22741,reversed_end boundary_orientations
+7,"[-3, 1, 1, 1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8795,22741,reversed_end
+7,"[-4, -1, -1, -1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5195,14158,main_aligned
+7,"[-1, -4, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2113,6235,main_aligned
+7,"[-1, -1, -4, -1, -1, -1]",EXACT,5,"[2, 3, 4, 5, 1]",918,2788,main_aligned
+7,"[-1, -1, -1, -4, -1, -1]",EXACT,5,"[3, 4, 2, 1, 5]",1023,3073,main_aligned
+7,"[-1, -1, -1, -1, -4, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3264,9547,main_aligned
+7,"[-1, -1, -1, -1, -1, -4]",EXACT,7,"[5, 4, 6, 3, 2, 1, 4]",9147,24241,main_aligned extra_aligned
+7,"[-4, 1, 1, 1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8795,22741,reversed_end
+7,"[-1, 1, -1, 1, -1, 4]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16246,40536,extra_alternating
+7,"[-1, -3, -1, -1, -1, -4]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2144,6489,extra_aligned
+7,"[-1, 3, -1, 1, -1, 4]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3040,8519,extra_alternating
+7,"[-1, -1, -3, -1, -1, -4]",EXACT,5,"[2, 3, 4, 5, 1]",921,2832,extra_aligned
+7,"[-1, 1, -3, 1, -1, 4]",EXACT,7,"[4, 3, 2, 1, 0, 5, 4]",6883,20050,extra_alternating
+7,"[-1, -1, -1, -3, -1, -4]",EXACT,5,"[3, 4, 2, 1, 5]",1027,3129,extra_aligned
+7,"[-1, 1, -1, 3, -1, 4]",EXACT,7,"[2, 1, 3, 4, 2, 5, 6]",5438,15386,extra_alternating
+7,"[-1, -1, -1, -1, -3, -4]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3326,9968,extra_aligned
+7,"[-1, 1, -1, 1, -3, 4]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6413,17748,extra_alternating
+7,"[-2, -1, -1, -1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4920,13337,boundary_orientations
+7,"[-2, -1, -1, -1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4620,12457,boundary_orientations
+7,"[-2, -1, -1, -1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4727,12745,boundary_orientations
+7,"[-2, -1, -1, 1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4464,11957,boundary_orientations
+7,"[-2, -1, -1, 1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4351,11647,boundary_orientations
+7,"[-2, -1, -1, 1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4492,12012,boundary_orientations
+7,"[-2, -1, -1, 1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4652,12475,boundary_orientations
+7,"[-2, -1, 1, -1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4453,11868,boundary_orientations
+7,"[-2, -1, 1, -1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4310,11449,boundary_orientations
+7,"[-2, -1, 1, -1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4161,11049,boundary_orientations
+7,"[-2, -1, 1, -1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4264,11340,boundary_orientations
+7,"[-2, -1, 1, 1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4424,11766,boundary_orientations
+7,"[-2, -1, 1, 1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4334,11522,boundary_orientations
+7,"[-2, -1, 1, 1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4526,12074,boundary_orientations
+7,"[-2, -1, 1, 1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4748,12680,boundary_orientations
+7,"[-2, 1, -1, -1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8137,20982,boundary_orientations
+7,"[-2, 1, -1, -1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7761,20012,boundary_orientations
+7,"[-2, 1, -1, -1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7386,19055,boundary_orientations
+7,"[-2, 1, -1, -1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7549,19474,boundary_orientations
+7,"[-2, 1, -1, 1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7273,18798,boundary_orientations
+7,"[-2, 1, -1, 1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7327,18924,boundary_orientations
+7,"[-2, 1, -1, 1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7612,19679,boundary_orientations
+7,"[-2, 1, 1, -1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7886,20392,boundary_orientations
+7,"[-2, 1, 1, -1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7592,19654,boundary_orientations
+7,"[-2, 1, 1, -1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7363,19116,boundary_orientations
+7,"[-2, 1, 1, -1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7559,19607,boundary_orientations
+7,"[-2, 1, 1, 1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7977,20670,boundary_orientations
+7,"[-2, 1, 1, 1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7803,20266,boundary_orientations
+7,"[-2, 1, 1, 1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8297,21503,boundary_orientations
+7,"[2, -1, -1, -1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8795,22741,boundary_orientations
+7,"[2, -1, -1, -1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8297,21503,boundary_orientations
+7,"[2, -1, -1, -1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7803,20266,boundary_orientations
+7,"[2, -1, -1, -1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7977,20670,boundary_orientations
+7,"[2, -1, -1, 1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7559,19607,boundary_orientations
+7,"[2, -1, -1, 1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7363,19116,boundary_orientations
+7,"[2, -1, -1, 1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7592,19654,boundary_orientations
+7,"[2, -1, -1, 1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7886,20392,boundary_orientations
+7,"[2, -1, 1, -1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7612,19679,boundary_orientations
+7,"[2, -1, 1, -1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7327,18924,boundary_orientations
+7,"[2, -1, 1, -1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7105,18370,boundary_orientations
+7,"[2, -1, 1, -1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7273,18798,boundary_orientations
+7,"[2, -1, 1, 1, -1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7549,19474,boundary_orientations
+7,"[2, -1, 1, 1, -1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7386,19055,boundary_orientations
+7,"[2, -1, 1, 1, 1, -1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",7761,20012,boundary_orientations
+7,"[2, -1, 1, 1, 1, 1]",EXACT,8,"[0, 1, 0, 2, 3, 4, 5, 6]",8137,20982,boundary_orientations
+7,"[2, 1, -1, -1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4748,12680,boundary_orientations
+7,"[2, 1, -1, -1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4526,12074,boundary_orientations
+7,"[2, 1, -1, -1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4334,11522,boundary_orientations
+7,"[2, 1, -1, -1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4424,11766,boundary_orientations
+7,"[2, 1, -1, 1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4264,11340,boundary_orientations
+7,"[2, 1, -1, 1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4161,11049,boundary_orientations
+7,"[2, 1, -1, 1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4310,11449,boundary_orientations
+7,"[2, 1, -1, 1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4453,11868,boundary_orientations
+7,"[2, 1, 1, -1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4652,12475,boundary_orientations
+7,"[2, 1, 1, -1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4492,12012,boundary_orientations
+7,"[2, 1, 1, -1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4351,11647,boundary_orientations
+7,"[2, 1, 1, -1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4464,11957,boundary_orientations
+7,"[2, 1, 1, 1, -1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4727,12745,boundary_orientations
+7,"[2, 1, 1, 1, -1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4620,12457,boundary_orientations
+7,"[2, 1, 1, 1, 1, -1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",4920,13337,boundary_orientations
+7,"[2, 1, 1, 1, 1, 1]",EXACT,7,"[1, 0, 2, 3, 4, 5, 6]",5195,14158,boundary_orientations
+7,"[-1, -2, -1, -1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2027,5929,boundary_orientations
+7,"[-1, -2, -1, -1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1932,5576,boundary_orientations
+7,"[-1, -2, -1, -1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1967,5691,boundary_orientations
+7,"[-1, -2, -1, 1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1885,5345,boundary_orientations
+7,"[-1, -2, -1, 1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1841,5219,boundary_orientations
+7,"[-1, -2, -1, 1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1893,5383,boundary_orientations
+7,"[-1, -2, -1, 1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1951,5565,boundary_orientations
+7,"[-1, -2, 1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1889,5306,boundary_orientations
+7,"[-1, -2, 1, -1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1831,5141,boundary_orientations
+7,"[-1, -2, 1, -1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1773,4970,boundary_orientations
+7,"[-1, -2, 1, -1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1815,5089,boundary_orientations
+7,"[-1, -2, 1, 1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1872,5291,boundary_orientations
+7,"[-1, -2, 1, 1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1837,5191,boundary_orientations
+7,"[-1, -2, 1, 1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1905,5425,boundary_orientations
+7,"[-1, -2, 1, 1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1991,5680,boundary_orientations
+7,"[-1, 2, -1, -1, -1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3390,9415,boundary_orientations
+7,"[-1, 2, -1, -1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3244,8998,boundary_orientations
+7,"[-1, 2, -1, -1, 1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3098,8563,boundary_orientations
+7,"[-1, 2, -1, -1, 1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3163,8735,boundary_orientations
+7,"[-1, 2, -1, 1, -1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3050,8367,boundary_orientations
+7,"[-1, 2, -1, 1, 1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3072,8437,boundary_orientations
+7,"[-1, 2, -1, 1, 1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3181,8740,boundary_orientations
+7,"[-1, 2, 1, -1, -1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2226,6289,boundary_orientations
+7,"[-1, 2, 1, -1, -1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2153,6066,boundary_orientations
+7,"[-1, 2, 1, -1, 1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2099,5898,boundary_orientations
+7,"[-1, 2, 1, -1, 1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2143,6033,boundary_orientations
+7,"[-1, 2, 1, 1, -1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2234,6387,boundary_orientations
+7,"[-1, 2, 1, 1, -1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2192,6259,boundary_orientations
+7,"[-1, 2, 1, 1, 1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2304,6647,boundary_orientations
+7,"[-1, 2, 1, 1, 1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2412,6991,boundary_orientations
+7,"[1, -2, -1, -1, -1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2412,6991,boundary_orientations
+7,"[1, -2, -1, -1, -1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2304,6647,boundary_orientations
+7,"[1, -2, -1, -1, 1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2192,6259,boundary_orientations
+7,"[1, -2, -1, -1, 1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2234,6387,boundary_orientations
+7,"[1, -2, -1, 1, -1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2143,6033,boundary_orientations
+7,"[1, -2, -1, 1, -1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2099,5898,boundary_orientations
+7,"[1, -2, -1, 1, 1, -1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2153,6066,boundary_orientations
+7,"[1, -2, -1, 1, 1, 1]",EXACT,6,"[2, 1, 3, 4, 5, 6]",2226,6289,boundary_orientations
+7,"[1, -2, 1, -1, -1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3181,8740,boundary_orientations
+7,"[1, -2, 1, -1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3072,8437,boundary_orientations
+7,"[1, -2, 1, -1, 1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",2989,8183,boundary_orientations
+7,"[1, -2, 1, -1, 1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3050,8367,boundary_orientations
+7,"[1, -2, 1, 1, -1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3163,8735,boundary_orientations
+7,"[1, -2, 1, 1, -1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3098,8563,boundary_orientations
+7,"[1, -2, 1, 1, 1, -1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3244,8998,boundary_orientations
+7,"[1, -2, 1, 1, 1, 1]",EXACT,7,"[0, 1, 2, 3, 4, 5, 6]",3390,9415,boundary_orientations
+7,"[1, 2, -1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1991,5680,boundary_orientations
+7,"[1, 2, -1, -1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1905,5425,boundary_orientations
+7,"[1, 2, -1, -1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1837,5191,boundary_orientations
+7,"[1, 2, -1, -1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1872,5291,boundary_orientations
+7,"[1, 2, -1, 1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1815,5089,boundary_orientations
+7,"[1, 2, -1, 1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1773,4970,boundary_orientations
+7,"[1, 2, -1, 1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1831,5141,boundary_orientations
+7,"[1, 2, -1, 1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1889,5306,boundary_orientations
+7,"[1, 2, 1, -1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1951,5565,boundary_orientations
+7,"[1, 2, 1, -1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1893,5383,boundary_orientations
+7,"[1, 2, 1, -1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1841,5219,boundary_orientations
+7,"[1, 2, 1, -1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1885,5345,boundary_orientations
+7,"[1, 2, 1, 1, -1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1967,5691,boundary_orientations
+7,"[1, 2, 1, 1, -1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",1932,5576,boundary_orientations
+7,"[1, 2, 1, 1, 1, -1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2027,5929,boundary_orientations
+7,"[1, 2, 1, 1, 1, 1]",EXACT,6,"[1, 2, 3, 4, 5, 6]",2113,6235,boundary_orientations
+7,"[-1, -1, -1, -1, -2, 1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3080,8701,boundary_orientations
+7,"[-1, -1, -1, -1, 2, -1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",7716,21076,boundary_orientations
+7,"[-1, -1, -1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2977,8204,boundary_orientations
+7,"[-1, -1, -1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2794,7615,boundary_orientations
+7,"[-1, -1, -1, 1, -2, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6720,18119,boundary_orientations
+7,"[-1, -1, -1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2750,7489,boundary_orientations
+7,"[-1, -1, -1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3005,8474,boundary_orientations
+7,"[-1, -1, 1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2884,8116,boundary_orientations
+7,"[-1, -1, 1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2632,7172,boundary_orientations
+7,"[-1, -1, 1, -1, 2, -1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6392,17217,boundary_orientations
+7,"[-1, -1, 1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2670,7273,boundary_orientations
+7,"[-1, -1, 1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2769,7577,boundary_orientations
+7,"[-1, -1, 1, 1, -2, 1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",7122,19374,boundary_orientations
+7,"[-1, -1, 1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2820,7847,boundary_orientations
+7,"[-1, -1, 1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3119,8998,boundary_orientations
+7,"[-1, 1, -1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3060,8814,boundary_orientations
+7,"[-1, 1, -1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2763,7689,boundary_orientations
+7,"[-1, 1, -1, -1, 2, -1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",6968,18976,boundary_orientations
+7,"[-1, 1, -1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2712,7425,boundary_orientations
+7,"[-1, 1, -1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2610,7095,boundary_orientations
+7,"[-1, 1, -1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2569,6980,boundary_orientations
+7,"[-1, 1, -1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2822,7926,boundary_orientations
+7,"[-1, 1, 1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2906,8166,boundary_orientations
+7,"[-1, 1, 1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2654,7207,boundary_orientations
+7,"[-1, 1, 1, -1, 2, -1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6439,17351,boundary_orientations
+7,"[-1, 1, 1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2697,7342,boundary_orientations
+7,"[-1, 1, 1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2843,7821,boundary_orientations
+7,"[-1, 1, 1, 1, -2, 1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",7351,20084,boundary_orientations
+7,"[-1, 1, 1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2951,8314,boundary_orientations
+7,"[-1, 1, 1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3271,9580,boundary_orientations
+7,"[1, -1, -1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3271,9580,boundary_orientations
+7,"[1, -1, -1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2951,8314,boundary_orientations
+7,"[1, -1, -1, -1, 2, -1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",7351,20084,boundary_orientations
+7,"[1, -1, -1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2843,7821,boundary_orientations
+7,"[1, -1, -1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2697,7342,boundary_orientations
+7,"[1, -1, -1, 1, -2, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6439,17351,boundary_orientations
+7,"[1, -1, -1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2654,7207,boundary_orientations
+7,"[1, -1, -1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2906,8166,boundary_orientations
+7,"[1, -1, 1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2822,7926,boundary_orientations
+7,"[1, -1, 1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2569,6980,boundary_orientations
+7,"[1, -1, 1, -1, 2, -1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6225,16768,boundary_orientations
+7,"[1, -1, 1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2610,7095,boundary_orientations
+7,"[1, -1, 1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2712,7425,boundary_orientations
+7,"[1, -1, 1, 1, -2, 1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",6968,18976,boundary_orientations
+7,"[1, -1, 1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2763,7689,boundary_orientations
+7,"[1, -1, 1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3060,8814,boundary_orientations
+7,"[1, 1, -1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3119,8998,boundary_orientations
+7,"[1, 1, -1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2820,7847,boundary_orientations
+7,"[1, 1, -1, -1, 2, -1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",7122,19374,boundary_orientations
+7,"[1, 1, -1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2769,7577,boundary_orientations
+7,"[1, 1, -1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2670,7273,boundary_orientations
+7,"[1, 1, -1, 1, -2, 1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6392,17217,boundary_orientations
+7,"[1, 1, -1, 1, 2, -1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2632,7172,boundary_orientations
+7,"[1, 1, -1, 1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2884,8116,boundary_orientations
+7,"[1, 1, 1, -1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",3005,8474,boundary_orientations
+7,"[1, 1, 1, -1, -2, 1]",EXACT,6,"[4, 5, 3, 2, 1, 0]",2750,7489,boundary_orientations
+7,"[1, 1, 1, -1, 2, -1]",EXACT,7,"[3, 4, 5, 3, 2, 1, 0]",6720,18119,boundary_orientations
+7,"[1, 1, 1, -1, 2, 1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2794,7615,boundary_orientations
+7,"[1, 1, 1, 1, -2, -1]",EXACT,6,"[5, 4, 3, 2, 1, 0]",2977,8204,boundary_orientations
+7,"[1, 1, 1, 1, -2, 1]",EXACT,7,"[4, 5, 4, 3, 2, 1, 0]",7716,21076,boundary_orientations
+7,"[1, 1, 1, 1, 2, -1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3080,8701,boundary_orientations
+7,"[1, 1, 1, 1, 2, 1]",EXACT,6,"[4, 3, 5, 2, 1, 3]",3264,9547,boundary_orientations
+7,"[-1, -1, -1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",20609,50996,boundary_orientations
+7,"[-1, -1, -1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",18735,46304,boundary_orientations
+7,"[-1, -1, -1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7864,20165,boundary_orientations
+7,"[-1, -1, -1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7359,18949,boundary_orientations
+7,"[-1, -1, -1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",17529,43564,boundary_orientations
+7,"[-1, -1, -1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",18204,45302,boundary_orientations
+7,"[-1, -1, -1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7892,20560,boundary_orientations
+7,"[-1, -1, 1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7545,19738,boundary_orientations
+7,"[-1, -1, 1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",17477,43755,boundary_orientations
+7,"[-1, -1, 1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16658,41524,boundary_orientations
+7,"[-1, -1, 1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7016,18066,boundary_orientations
+7,"[-1, -1, 1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7258,18633,boundary_orientations
+7,"[-1, -1, 1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",17265,42917,boundary_orientations
+7,"[-1, -1, 1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",18554,46284,boundary_orientations
+7,"[-1, -1, 1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",8172,21513,boundary_orientations
+7,"[-1, 1, -1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7988,21054,boundary_orientations
+7,"[-1, 1, -1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",18180,45434,boundary_orientations
+7,"[-1, 1, -1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16865,41948,boundary_orientations
+7,"[-1, 1, -1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7101,18221,boundary_orientations
+7,"[-1, 1, -1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",6838,17595,boundary_orientations
+7,"[-1, 1, -1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",16998,42574,boundary_orientations
+7,"[-1, 1, -1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7356,19230,boundary_orientations
+7,"[-1, 1, 1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7583,19751,boundary_orientations
+7,"[-1, 1, 1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",17489,43651,boundary_orientations
+7,"[-1, 1, 1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16779,41755,boundary_orientations
+7,"[-1, 1, 1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7081,18186,boundary_orientations
+7,"[-1, 1, 1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7477,19154,boundary_orientations
+7,"[-1, 1, 1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",17786,44045,boundary_orientations
+7,"[-1, 1, 1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",19407,48252,boundary_orientations
+7,"[-1, 1, 1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",8627,22809,boundary_orientations
+7,"[1, -1, -1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",8627,22809,boundary_orientations
+7,"[1, -1, -1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",19407,48252,boundary_orientations
+7,"[1, -1, -1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",17786,44045,boundary_orientations
+7,"[1, -1, -1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7477,19154,boundary_orientations
+7,"[1, -1, -1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7081,18186,boundary_orientations
+7,"[1, -1, -1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16779,41755,boundary_orientations
+7,"[1, -1, -1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",17489,43651,boundary_orientations
+7,"[1, -1, -1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7583,19751,boundary_orientations
+7,"[1, -1, 1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7356,19230,boundary_orientations
+7,"[1, -1, 1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",16998,42574,boundary_orientations
+7,"[1, -1, 1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16246,40536,boundary_orientations
+7,"[1, -1, 1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",6838,17595,boundary_orientations
+7,"[1, -1, 1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7101,18221,boundary_orientations
+7,"[1, -1, 1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16865,41948,boundary_orientations
+7,"[1, -1, 1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",18180,45434,boundary_orientations
+7,"[1, -1, 1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7988,21054,boundary_orientations
+7,"[1, 1, -1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",8172,21513,boundary_orientations
+7,"[1, 1, -1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",18554,46284,boundary_orientations
+7,"[1, 1, -1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",17265,42917,boundary_orientations
+7,"[1, 1, -1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7258,18633,boundary_orientations
+7,"[1, 1, -1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7016,18066,boundary_orientations
+7,"[1, 1, -1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",16658,41524,boundary_orientations
+7,"[1, 1, -1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",17477,43755,boundary_orientations
+7,"[1, 1, -1, 1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7545,19738,boundary_orientations
+7,"[1, 1, 1, -1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7892,20560,boundary_orientations
+7,"[1, 1, 1, -1, -1, 2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",18204,45302,boundary_orientations
+7,"[1, 1, 1, -1, 1, -2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",17529,43564,boundary_orientations
+7,"[1, 1, 1, -1, 1, 2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7359,18949,boundary_orientations
+7,"[1, 1, 1, 1, -1, -2]",EXACT,7,"[5, 6, 4, 3, 2, 1, 0]",7864,20165,boundary_orientations
+7,"[1, 1, 1, 1, -1, 2]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",18735,46304,boundary_orientations
+7,"[1, 1, 1, 1, 1, -2]",EXACT,8,"[4, 5, 6, 5, 3, 2, 1, 0]",20609,50996,boundary_orientations
+7,"[1, 1, 1, 1, 1, 2]",EXACT,7,"[5, 4, 6, 3, 2, 1, 4]",9147,24241,boundary_orientations
+8,"[-1, -2, -1, -1, -1, -1, -1]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10360,31971,aligned main_aligned
+8,"[-1, -3, -1, -1, -1, -1, -1]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10360,31971,aligned main_aligned
+8,"[-1, -1, -2, -1, -1, -1, -1]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4504,14396,aligned main_aligned
+8,"[-1, -1, -3, -1, -1, -1, -1]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4504,14396,aligned main_aligned
+8,"[-1, -1, -1, -2, -1, -1, -1]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5084,16221,aligned main_aligned
+8,"[-1, -1, -1, -3, -1, -1, -1]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5084,16221,aligned main_aligned
+8,"[-1, -1, -1, -1, -2, -1, -1]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5474,17285,aligned main_aligned
+8,"[-1, -1, -1, -1, -3, -1, -1]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5474,17285,aligned main_aligned
+8,"[-1, -1, -1, -1, -1, -2, -1]",EXACT,7,"[1, 3, 5, 6, 7, 4, 2]",11277,34543,aligned main_aligned
+8,"[-1, -1, -1, -1, -1, -3, -1]",EXACT,7,"[1, 3, 5, 6, 7, 4, 2]",11277,34543,aligned main_aligned
+8,"[-1, -1, -1, -1, -1, -1, -2]",EXACT,8,"[1, 3, 6, 7, 5, 4, 2, 7]",31898,89743,aligned main_aligned
+8,"[-1, -2, -1, -1, -1, -1, -2]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10629,33705,aligned
+8,"[-1, -3, -1, -1, -1, -1, -2]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10629,33705,aligned
+8,"[-1, -1, -2, -1, -1, -1, -2]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4549,14777,aligned
+8,"[-1, -1, -3, -1, -1, -1, -2]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4549,14777,aligned
+8,"[-1, -1, -1, -2, -1, -1, -2]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5142,16696,aligned
+8,"[-1, -1, -1, -3, -1, -1, -2]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5142,16696,aligned
+8,"[-1, -1, -1, -1, -2, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5544,17848,aligned
+8,"[-1, -1, -1, -1, -3, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5544,17848,aligned
+8,"[-1, -1, -1, -1, -1, -2, -2]",EXACT,7,"[1, 3, 6, 5, 4, 2, 6]",11546,36102,aligned
+8,"[-1, -1, -1, -1, -1, -3, -2]",EXACT,7,"[1, 3, 6, 5, 4, 2, 6]",11546,36102,aligned
+8,"[-2, -1, -1, -1, -1, -1, -1]",EXACT,8,"[1, 0, 2, 0, 4, 3, 6, 5]",26143,74122,aligned main_aligned
+8,"[-2, -2, -1, -1, -1, -1, -1]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10924,34740,aligned
+8,"[-2, -3, -1, -1, -1, -1, -1]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10924,34740,aligned
+8,"[-2, -1, -2, -1, -1, -1, -1]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4643,15283,aligned
+8,"[-2, -1, -3, -1, -1, -1, -1]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4643,15283,aligned
+8,"[-2, -1, -1, -2, -1, -1, -1]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5225,17145,aligned
+8,"[-2, -1, -1, -3, -1, -1, -1]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5225,17145,aligned
+8,"[-2, -1, -1, -1, -2, -1, -1]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5615,18206,aligned
+8,"[-2, -1, -1, -1, -3, -1, -1]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5615,18206,aligned
+8,"[-2, -1, -1, -1, -1, -2, -1]",EXACT,7,"[1, 3, 5, 6, 7, 4, 2]",12014,38516,aligned
+8,"[-2, -1, -1, -1, -1, -3, -1]",EXACT,7,"[1, 3, 5, 6, 7, 4, 2]",12014,38516,aligned
+8,"[-2, -1, -1, -1, -1, -1, -2]",EXACT,8,"[1, 0, 2, 0, 4, 3, 6, 5]",27760,82925,aligned
+8,"[-2, -2, -1, -1, -1, -1, -2]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",11193,36471,aligned
+8,"[-2, -3, -1, -1, -1, -1, -2]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",11193,36471,aligned
+8,"[-2, -1, -2, -1, -1, -1, -2]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4688,15664,aligned
+8,"[-2, -1, -3, -1, -1, -1, -2]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4688,15664,aligned
+8,"[-2, -1, -1, -2, -1, -1, -2]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5283,17620,aligned
+8,"[-2, -1, -1, -3, -1, -1, -2]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5283,17620,aligned
+8,"[-2, -1, -1, -1, -2, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5685,18769,aligned
+8,"[-2, -1, -1, -1, -3, -1, -2]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5685,18769,aligned
+8,"[-2, -1, -1, -1, -1, -2, -2]",EXACT,7,"[1, 3, 6, 5, 4, 2, 6]",12283,40072,aligned
+8,"[-2, -1, -1, -1, -1, -3, -2]",EXACT,7,"[1, 3, 6, 5, 4, 2, 6]",12283,40072,aligned
+8,"[-2, 1, -1, 1, -1, 1, -1]",EXACT,9,"[0, 1, 0, 2, 3, 4, 5, 6, 7]",35216,94584,alternating_single
+8,"[-3, 1, -1, 1, -1, 1, -1]",EXACT,9,"[0, 1, 0, 2, 3, 4, 5, 6, 7]",35216,94584,alternating_single
+8,"[-1, 2, -1, 1, -1, 1, -1]",EXACT,8,"[0, 1, 2, 3, 4, 5, 6, 7]",14522,41650,alternating_single
+8,"[-1, 3, -1, 1, -1, 1, -1]",EXACT,8,"[0, 1, 2, 3, 4, 5, 6, 7]",14522,41650,alternating_single
+8,"[-1, 1, -2, 1, -1, 1, -1]",EXACT,9,"[0, 3, 2, 4, 3, 1, 5, 6, 7]",51231,156322,alternating_single
+8,"[-1, 1, -3, 1, -1, 1, -1]",EXACT,9,"[0, 3, 2, 4, 3, 1, 5, 6, 7]",51231,156322,alternating_single
+8,"[-1, 1, -1, 2, -1, 1, -1]",EXACT,8,"[2, 1, 3, 4, 2, 5, 6, 7]",26707,78205,alternating_single
+8,"[-1, 1, -1, 3, -1, 1, -1]",EXACT,8,"[2, 1, 3, 4, 2, 5, 6, 7]",26707,78205,alternating_single
+8,"[-1, 1, -1, 1, -2, 1, -1]",EXACT,9,"[3, 2, 4, 5, 3, 1, 0, 4, 6]",89728,277104,alternating_single
+8,"[-1, 1, -1, 1, -3, 1, -1]",EXACT,9,"[3, 2, 4, 5, 3, 1, 0, 4, 6]",89728,277104,alternating_single
+8,"[-1, 1, -1, 1, -1, 2, -1]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",33265,94082,alternating_single
+8,"[-1, 1, -1, 1, -1, 3, -1]",EXACT,8,"[4, 5, 6, 4, 3, 2, 1, 0]",33265,94082,alternating_single
+8,"[-1, 1, -1, 1, -1, 1, -2]",EXACT,9,"[5, 6, 7, 5, 4, 3, 2, 1, 0]",85345,222771,alternating_single
+8,"[-1, 1, -1, 1, -1, 1, -3]",EXACT,9,"[5, 6, 7, 5, 4, 3, 2, 1, 0]",85345,222771,alternating_single
+8,"[-2, 1, 1, 1, 1, 1, 1]",EXACT,9,"[0, 1, 0, 2, 0, 4, 3, 6, 5]",45529,122849,reversed_end
+8,"[-3, -1, -1, -1, -1, -1, -1]",EXACT,8,"[1, 0, 2, 0, 4, 3, 6, 5]",26143,74122,main_aligned
+8,"[-1, -1, -1, -1, -1, -1, -3]",EXACT,8,"[1, 3, 6, 7, 5, 4, 2, 7]",31898,89743,main_aligned
+8,"[-3, 1, 1, 1, 1, 1, 1]",EXACT,9,"[0, 1, 0, 2, 0, 4, 3, 6, 5]",45529,122849,reversed_end
+8,"[-4, -1, -1, -1, -1, -1, -1]",EXACT,8,"[1, 0, 2, 0, 4, 3, 6, 5]",26143,74122,main_aligned
+8,"[-1, -4, -1, -1, -1, -1, -1]",EXACT,7,"[1, 2, 1, 4, 3, 6, 5]",10360,31971,main_aligned
+8,"[-1, -1, -4, -1, -1, -1, -1]",EXACT,6,"[2, 3, 4, 5, 6, 1]",4504,14396,main_aligned
+8,"[-1, -1, -1, -4, -1, -1, -1]",EXACT,6,"[3, 4, 2, 5, 6, 1]",5084,16221,main_aligned
+8,"[-1, -1, -1, -1, -4, -1, -1]",EXACT,6,"[4, 5, 3, 2, 1, 6]",5474,17285,main_aligned
+8,"[-1, -1, -1, -1, -1, -4, -1]",EXACT,7,"[1, 3, 5, 6, 7, 4, 2]",11277,34543,main_aligned
+8,"[-1, -1, -1, -1, -1, -1, -4]",EXACT,8,"[1, 3, 6, 7, 5, 4, 2, 7]",31898,89743,main_aligned
+8,"[-4, 1, 1, 1, 1, 1, 1]",EXACT,9,"[0, 1, 0, 2, 0, 4, 3, 6, 5]",45529,122849,reversed_end

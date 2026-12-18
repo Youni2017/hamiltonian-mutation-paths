@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this computational supplement when reusing the code or data."
+type: software
+title: "Hamiltonian mutation distance on paths with one heavy edge — computational supplement"
+authors:
+  - family-names: Chen
+    given-names: Zihan
+    affiliation: University of Pennsylvania
+version: "1.0.0"
+repository-code: "https://github.com/Youni2017/hamiltonian-mutation-paths"
+abstract: >-
+  Python programs and data for computing the minimum number of quiver mutations
+  needed to obtain a directed Hamiltonian cycle from a weighted path. The
+  repository contains 1,436 inputs on four to eight vertices and ten additional
+  inputs on nine or ten vertices, shortest mutation words, independent checks
+  and instructions for reproducing the computations in Section 6.
+keywords:
+  - quiver mutation
+  - Hamiltonian cycle
+  - weighted paths
+  - exact breadth-first search

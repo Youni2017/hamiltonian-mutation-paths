@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "scope": "e=0,1 at the left. First edge negative, remaining signs free. Upper words n=4..11 at a=2,3,10^12+39. Short permutations n=4..8 at a=2.",
+  "counts": {
+    "aligned_at_left": 3060,
+    "upper_words": 6120,
+    "permutation_inputs": 248,
+    "short_permutations": 398096,
+    "initial_leaf": 2295,
+    "aligned_at_right": 765
+  }
+}

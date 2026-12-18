@@ -1,0 +1,117 @@
+{
+  "status": "PASSED",
+  "inputs_sha256": "5380f5b04d9f92c45825ca6b3c9f1ff4d0142b40b0a0cf779b907be21954656a",
+  "ledger": {
+    "main_aligned": {
+      "size": 75,
+      "new": 75,
+      "cumulative": 75
+    },
+    "reversed_end": {
+      "size": 15,
+      "new": 15,
+      "cumulative": 90
+    },
+    "aligned": {
+      "size": 255,
+      "new": 207,
+      "cumulative": 297
+    },
+    "alternating": {
+      "size": 212,
+      "new": 212,
+      "cumulative": 509
+    },
+    "all_signs_single": {
+      "size": 496,
+      "new": 442,
+      "cumulative": 951
+    },
+    "alternating_single": {
+      "size": 50,
+      "new": 14,
+      "cumulative": 965
+    },
+    "unit_interior": {
+      "size": 448,
+      "new": 200,
+      "cumulative": 1165
+    },
+    "extra_aligned": {
+      "size": 28,
+      "new": 10,
+      "cumulative": 1175
+    },
+    "extra_alternating": {
+      "size": 28,
+      "new": 14,
+      "cumulative": 1189
+    },
+    "boundary_orientations": {
+      "size": 472,
+      "new": 247,
+      "cumulative": 1436
+    }
+  },
+  "orientation": {
+    "4_1_aligned": 6,
+    "4_1_isolated": 2,
+    "4_0_aligned": 8,
+    "4_0_isolated": 8,
+    "5_1_aligned": 24,
+    "5_1_isolated": 8,
+    "5_0_aligned": 16,
+    "5_0_isolated": 16,
+    "6_1_aligned": 48,
+    "6_1_isolated": 16,
+    "6_0_aligned": 32,
+    "6_0_isolated": 32,
+    "7_1_aligned": 96,
+    "7_1_isolated": 32,
+    "7_0_aligned": 64,
+    "7_0_isolated": 64
+  },
+  "input_count": 1436,
+  "by_suite": {
+    "aligned": 255,
+    "all_signs_single": 496,
+    "main_aligned": 75,
+    "boundary_orientations": 472,
+    "alternating": 212,
+    "alternating_single": 50,
+    "unit_interior": 448,
+    "extra_aligned": 28,
+    "extra_alternating": 28,
+    "reversed_end": 15
+  },
+  "alternating_excess": {
+    "1": 194,
+    "2": 18
+  },
+  "alternating_table": {
+    "4": {
+      "1": 4,
+      "0": 5
+    },
+    "5": {
+      "1": 5,
+      "0": 6
+    },
+    "6": {
+      "1": 6,
+      "2": 7,
+      "0": 7
+    },
+    "7": {
+      "1": 7,
+      "2": 7,
+      "0": 8
+    },
+    "8": {
+      "0": 9,
+      "1": 8,
+      "2": 9,
+      "3": 8
+    }
+  }
+}
